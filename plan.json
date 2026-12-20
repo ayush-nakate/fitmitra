@@ -1,0 +1,1309 @@
+{
+ "appVersion": "1.1.0",
+ "dataSchemaVersion": 1,
+ "timezone": "Australia/Sydney",
+ "currency": "AUD",
+ "units": {
+  "weight": "kg",
+  "height": "cm",
+  "food": "g",
+  "water": "ml"
+ },
+ "defaults": {
+  "weeklyFoodBudget": 60,
+  "gymDays": 4,
+  "goal": "recomposition",
+  "dietType": "non-veg"
+ },
+ "activityFactors": {
+  "sedentary": 1.2,
+  "lightlyActive": 1.375,
+  "moderatelyActive": 1.55,
+  "veryActive": 1.725
+ },
+ "goals": {
+  "cut": -350,
+  "recomposition": -150,
+  "leanBulk": 200,
+  "maintenance": 0
+ },
+ "calorieFloors": {
+  "male": 1500,
+  "female": 1200,
+  "other": 1500
+ },
+ "macros": {
+  "proteinGramsPerKg": 2.0,
+  "proteinMinimumGramsPerKg": 1.8,
+  "proteinMaximumGramsPerKg": 2.2,
+  "fatMinimumGramsPerKg": 0.8,
+  "proteinCaloriesPerGram": 4,
+  "carbCaloriesPerGram": 4,
+  "fatCaloriesPerGram": 9
+ },
+ "hydration": {
+  "mlPerKg": 35,
+  "gymDayExtraMl": 500,
+  "waterButtonMl": 250
+ },
+ "safety": {
+  "minimumAdultBmi": 18.5,
+  "minimumAdultAge": 18,
+  "blockDeficitUnderAge": true,
+  "blockDeficitUnderBmi": true,
+  "medicalDisclaimer": "Not medical advice. Consult a doctor or accredited dietitian if you have health conditions, are under 18, are underweight, or have special nutritional requirements."
+ },
+ "weeklyRecalculation": {
+  "enabled": true,
+  "intervalDays": 7,
+  "weightSource": "latest-weight-log"
+ },
+ "storage": {
+  "databaseName": "FitMitraDB",
+  "databaseVersion": 1
+ },
+ "mealTimes": {
+  "breakfast": "07:30",
+  "lunch": "12:30",
+  "preWorkout": "16:30",
+  "postWorkout": "18:45",
+  "dinner": "19:45",
+  "snack": "21:00"
+ },
+ "mealPlan": {
+  "note": "Meal nutrition values are estimates. Choose one option per slot. Adjust portions to your calculated target; this starter plan is a template, not a clinically prescribed diet. Options are filtered to match your diet type (vegetarian, vegetarian + eggs or non-vegetarian). Wednesday, Saturday and Sunday are rest days, so the workout snacks become ordinary snacks.",
+  "days": [
+   {
+    "day": "Monday",
+    "meals": [
+     {
+      "slot": "Breakfast",
+      "time": "07:30",
+      "options": [
+       {
+        "dish": "Vegetable poha + curd",
+        "portion": "Poha 250 g (1 bowl), curd 150 g (¾ cup)",
+        "kcal": 380,
+        "protein": 14,
+        "carbs": 57,
+        "fat": 10,
+        "diet": "veg"
+       },
+       {
+        "dish": "2-egg bhurji + chapati",
+        "portion": "2 eggs, 1 chapati, tomato/onion",
+        "kcal": 360,
+        "protein": 20,
+        "carbs": 30,
+        "fat": 16,
+        "diet": "egg"
+       }
+      ]
+     },
+     {
+      "slot": "Lunch",
+      "time": "12:30",
+      "options": [
+       {
+        "dish": "Varan-bhaat + cabbage sabzi",
+        "portion": "Rice 160 g (1 cup), varan 200 g (1 cup), sabzi 100 g",
+        "kcal": 480,
+        "protein": 18,
+        "carbs": 82,
+        "fat": 7,
+        "diet": "veg"
+       },
+       {
+        "dish": "Matki usal + jowar bhakri",
+        "portion": "Usal 200 g (1 cup), bhakri 1 medium",
+        "kcal": 450,
+        "protein": 20,
+        "carbs": 72,
+        "fat": 7,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Pre-workout",
+      "time": "16:30",
+      "options": [
+       {
+        "dish": "Banana + roasted peanuts",
+        "portion": "1 banana, peanuts 15 g (1 tbsp)",
+        "kcal": 190,
+        "protein": 5,
+        "carbs": 30,
+        "fat": 7,
+        "diet": "veg"
+       },
+       {
+        "dish": "Toast + curd",
+        "portion": "1 slice wholemeal, curd 100 g",
+        "kcal": 170,
+        "protein": 8,
+        "carbs": 26,
+        "fat": 4,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Post-workout",
+      "time": "18:45",
+      "options": [
+       {
+        "dish": "Soy chunk chaat",
+        "portion": "Cooked soy chunks 120 g, onion, tomato, lemon",
+        "kcal": 190,
+        "protein": 24,
+        "carbs": 14,
+        "fat": 4,
+        "diet": "veg"
+       },
+       {
+        "dish": "Milk + boiled eggs",
+        "portion": "250 ml milk, 2 eggs",
+        "kcal": 276,
+        "protein": 21,
+        "carbs": 13,
+        "fat": 15,
+        "diet": "egg"
+       }
+      ]
+     },
+     {
+      "slot": "Dinner",
+      "time": "19:45",
+      "options": [
+       {
+        "dish": "Chicken curry + bhakri + veg",
+        "portion": "Chicken 120 g cooked, 1 small bhakri, veg 100 g",
+        "kcal": 470,
+        "protein": 38,
+        "carbs": 47,
+        "fat": 13,
+        "diet": "non-veg"
+       },
+       {
+        "dish": "Pithla + chapati + salad",
+        "portion": "Pithla 200 g, 2 chapati, salad",
+        "kcal": 460,
+        "protein": 20,
+        "carbs": 65,
+        "fat": 12,
+        "diet": "veg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "meals": [
+     {
+      "slot": "Breakfast",
+      "time": "07:30",
+      "options": [
+       {
+        "dish": "Upma + Greek yoghurt",
+        "portion": "Upma 220 g, yoghurt 150 g",
+        "kcal": 360,
+        "protein": 18,
+        "carbs": 48,
+        "fat": 10,
+        "diet": "veg"
+       },
+       {
+        "dish": "Thalipeeth + curd",
+        "portion": "1 medium thalipeeth, curd 150 g",
+        "kcal": 390,
+        "protein": 14,
+        "carbs": 48,
+        "fat": 15,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Lunch",
+      "time": "12:30",
+      "options": [
+       {
+        "dish": "Chicken rice bowl + salad",
+        "portion": "Chicken 120 g, rice 150 g, salad 100 g",
+        "kcal": 470,
+        "protein": 38,
+        "carbs": 55,
+        "fat": 9,
+        "diet": "non-veg"
+       },
+       {
+        "dish": "Chole + rice",
+        "portion": "Chole 200 g, rice 120 g",
+        "kcal": 460,
+        "protein": 18,
+        "carbs": 75,
+        "fat": 9,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Pre-workout",
+      "time": "16:30",
+      "options": [
+       {
+        "dish": "Banana + milk",
+        "portion": "1 banana, milk 200 ml",
+        "kcal": 200,
+        "protein": 8,
+        "carbs": 38,
+        "fat": 3,
+        "diet": "veg"
+       },
+       {
+        "dish": "Apple + peanuts",
+        "portion": "1 apple, peanuts 20 g",
+        "kcal": 210,
+        "protein": 5,
+        "carbs": 29,
+        "fat": 10,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Post-workout",
+      "time": "18:45",
+      "options": [
+       {
+        "dish": "Egg bhurji",
+        "portion": "2 eggs + 2 egg whites",
+        "kcal": 240,
+        "protein": 24,
+        "carbs": 4,
+        "fat": 14,
+        "diet": "egg"
+       },
+       {
+        "dish": "Soy chunks",
+        "portion": "Cooked soy chunks 150 g",
+        "kcal": 190,
+        "protein": 26,
+        "carbs": 16,
+        "fat": 2,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Dinner",
+      "time": "19:45",
+      "options": [
+       {
+        "dish": "Amti + bhakri + beans sabzi",
+        "portion": "Amti 200 g, bhakri 1, beans 100 g",
+        "kcal": 450,
+        "protein": 18,
+        "carbs": 68,
+        "fat": 10,
+        "diet": "veg"
+       },
+       {
+        "dish": "Paneer bhurji + chapati",
+        "portion": "Paneer 100 g, 2 chapati, veg",
+        "kcal": 480,
+        "protein": 24,
+        "carbs": 48,
+        "fat": 19,
+        "diet": "veg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "day": "Wednesday",
+    "meals": [
+     {
+      "slot": "Breakfast",
+      "time": "07:30",
+      "options": [
+       {
+        "dish": "Overnight oats + yoghurt",
+        "portion": "Oats 40 g, yoghurt 170 g, fruit",
+        "kcal": 350,
+        "protein": 20,
+        "carbs": 48,
+        "fat": 8,
+        "diet": "veg"
+       },
+       {
+        "dish": "Kanda poha + boiled egg",
+        "portion": "Poha 220 g, 1 egg",
+        "kcal": 360,
+        "protein": 13,
+        "carbs": 52,
+        "fat": 11,
+        "diet": "egg"
+       }
+      ]
+     },
+     {
+      "slot": "Lunch",
+      "time": "12:30",
+      "options": [
+       {
+        "dish": "Zunka + bhakri + salad",
+        "portion": "Zunka 180 g, bhakri 1, salad",
+        "kcal": 470,
+        "protein": 20,
+        "carbs": 65,
+        "fat": 13,
+        "diet": "veg"
+       },
+       {
+        "dish": "Dal rice + curd",
+        "portion": "Dal 200 g, rice 150 g, curd 100 g",
+        "kcal": 460,
+        "protein": 20,
+        "carbs": 75,
+        "fat": 7,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Afternoon snack",
+      "time": "16:30",
+      "options": [
+       {
+        "dish": "Banana + yoghurt",
+        "portion": "1 banana, yoghurt 100 g",
+        "kcal": 170,
+        "protein": 5,
+        "carbs": 32,
+        "fat": 3,
+        "diet": "veg"
+       },
+       {
+        "dish": "Toast + peanut butter",
+        "portion": "2 slices, peanut butter 10 g",
+        "kcal": 220,
+        "protein": 9,
+        "carbs": 32,
+        "fat": 7,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Evening snack",
+      "time": "18:45",
+      "options": [
+       {
+        "dish": "Tuna sandwich",
+        "portion": "Tuna 95 g, 2 wholemeal slices",
+        "kcal": 285,
+        "protein": 32,
+        "carbs": 30,
+        "fat": 3,
+        "diet": "non-veg"
+       },
+       {
+        "dish": "Soy and veg stir-fry",
+        "portion": "Soy 120 g, vegetables 100 g",
+        "kcal": 210,
+        "protein": 25,
+        "carbs": 17,
+        "fat": 4,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Dinner",
+      "time": "19:45",
+      "options": [
+       {
+        "dish": "Egg curry + rice",
+        "portion": "2 eggs, gravy, rice 130 g",
+        "kcal": 430,
+        "protein": 19,
+        "carbs": 48,
+        "fat": 17,
+        "diet": "egg"
+       },
+       {
+        "dish": "Moong usal + chapati",
+        "portion": "Usal 200 g, 2 chapati",
+        "kcal": 450,
+        "protein": 22,
+        "carbs": 67,
+        "fat": 8,
+        "diet": "veg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "day": "Thursday",
+    "meals": [
+     {
+      "slot": "Breakfast",
+      "time": "07:30",
+      "options": [
+       {
+        "dish": "Besan chilla + curd",
+        "portion": "2 small chilla (80 g besan), curd 100 g",
+        "kcal": 360,
+        "protein": 19,
+        "carbs": 42,
+        "fat": 11,
+        "diet": "veg"
+       },
+       {
+        "dish": "Upma + 2 egg whites",
+        "portion": "Upma 220 g, 2 egg whites",
+        "kcal": 330,
+        "protein": 15,
+        "carbs": 46,
+        "fat": 8,
+        "diet": "egg"
+       }
+      ]
+     },
+     {
+      "slot": "Lunch",
+      "time": "12:30",
+      "options": [
+       {
+        "dish": "Matki usal + rice",
+        "portion": "Usal 200 g, rice 150 g",
+        "kcal": 440,
+        "protein": 19,
+        "carbs": 72,
+        "fat": 7,
+        "diet": "veg"
+       },
+       {
+        "dish": "Chicken curry + chapati",
+        "portion": "Chicken 120 g, 2 chapati",
+        "kcal": 480,
+        "protein": 39,
+        "carbs": 45,
+        "fat": 14,
+        "diet": "non-veg"
+       }
+      ]
+     },
+     {
+      "slot": "Pre-workout",
+      "time": "16:30",
+      "options": [
+       {
+        "dish": "Banana + roasted chana",
+        "portion": "Banana 1, roasted chana 25 g",
+        "kcal": 210,
+        "protein": 7,
+        "carbs": 39,
+        "fat": 3,
+        "diet": "veg"
+       },
+       {
+        "dish": "Milk + dates",
+        "portion": "Milk 200 ml, 2 dates",
+        "kcal": 190,
+        "protein": 7,
+        "carbs": 31,
+        "fat": 4,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Post-workout",
+      "time": "18:45",
+      "options": [
+       {
+        "dish": "2 boiled eggs + milk",
+        "portion": "2 eggs, milk 150 ml",
+        "kcal": 230,
+        "protein": 19,
+        "carbs": 8,
+        "fat": 14,
+        "diet": "egg"
+       },
+       {
+        "dish": "Soy chunk salad",
+        "portion": "Soy 130 g, salad",
+        "kcal": 200,
+        "protein": 25,
+        "carbs": 15,
+        "fat": 3,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Dinner",
+      "time": "19:45",
+      "options": [
+       {
+        "dish": "Pithla + bhakri + veg",
+        "portion": "Pithla 200 g, bhakri 1, veg 100 g",
+        "kcal": 470,
+        "protein": 20,
+        "carbs": 68,
+        "fat": 11,
+        "diet": "veg"
+       },
+       {
+        "dish": "Dal khichdi + yoghurt",
+        "portion": "Khichdi 250 g, yoghurt 100 g",
+        "kcal": 440,
+        "protein": 18,
+        "carbs": 68,
+        "fat": 9,
+        "diet": "veg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "day": "Friday",
+    "meals": [
+     {
+      "slot": "Breakfast",
+      "time": "07:30",
+      "options": [
+       {
+        "dish": "Poha + boiled eggs",
+        "portion": "Poha 200 g, 2 eggs",
+        "kcal": 430,
+        "protein": 19,
+        "carbs": 48,
+        "fat": 16,
+        "diet": "egg"
+       },
+       {
+        "dish": "Oats + milk + banana",
+        "portion": "Oats 40 g, milk 200 ml, banana",
+        "kcal": 360,
+        "protein": 14,
+        "carbs": 61,
+        "fat": 7,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Lunch",
+      "time": "12:30",
+      "options": [
+       {
+        "dish": "Chicken rice bowl",
+        "portion": "Chicken 120 g, rice 150 g, veg",
+        "kcal": 470,
+        "protein": 38,
+        "carbs": 55,
+        "fat": 9,
+        "diet": "non-veg"
+       },
+       {
+        "dish": "Chana masala + bhakri",
+        "portion": "Chana 200 g, bhakri 1",
+        "kcal": 470,
+        "protein": 19,
+        "carbs": 72,
+        "fat": 9,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Pre-workout",
+      "time": "16:30",
+      "options": [
+       {
+        "dish": "Fruit + peanuts",
+        "portion": "1 seasonal fruit, peanuts 20 g",
+        "kcal": 200,
+        "protein": 5,
+        "carbs": 28,
+        "fat": 10,
+        "diet": "veg"
+       },
+       {
+        "dish": "Curd + banana",
+        "portion": "Curd 150 g, banana ½",
+        "kcal": 170,
+        "protein": 6,
+        "carbs": 25,
+        "fat": 5,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Post-workout",
+      "time": "18:45",
+      "options": [
+       {
+        "dish": "Soy chunks",
+        "portion": "Cooked soy 150 g",
+        "kcal": 190,
+        "protein": 26,
+        "carbs": 16,
+        "fat": 2,
+        "diet": "veg"
+       },
+       {
+        "dish": "Egg bhurji",
+        "portion": "2 eggs + 2 whites",
+        "kcal": 240,
+        "protein": 24,
+        "carbs": 4,
+        "fat": 14,
+        "diet": "egg"
+       }
+      ]
+     },
+     {
+      "slot": "Dinner",
+      "time": "19:45",
+      "options": [
+       {
+        "dish": "Amti + rice + veg",
+        "portion": "Amti 200 g, rice 130 g, veg",
+        "kcal": 440,
+        "protein": 18,
+        "carbs": 70,
+        "fat": 8,
+        "diet": "veg"
+       },
+       {
+        "dish": "Chicken + sweet potato",
+        "portion": "Chicken 120 g, sweet potato 180 g",
+        "kcal": 430,
+        "protein": 37,
+        "carbs": 40,
+        "fat": 10,
+        "diet": "non-veg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "day": "Saturday",
+    "meals": [
+     {
+      "slot": "Breakfast",
+      "time": "08:00",
+      "options": [
+       {
+        "dish": "Thalipeeth + curd",
+        "portion": "1 medium, curd 150 g",
+        "kcal": 390,
+        "protein": 14,
+        "carbs": 48,
+        "fat": 15,
+        "diet": "veg"
+       },
+       {
+        "dish": "Egg bhurji toast",
+        "portion": "2 eggs, 2 slices wholemeal",
+        "kcal": 395,
+        "protein": 23,
+        "carbs": 32,
+        "fat": 17,
+        "diet": "egg"
+       }
+      ]
+     },
+     {
+      "slot": "Lunch",
+      "time": "12:45",
+      "options": [
+       {
+        "dish": "Misal (less farsan) + pav",
+        "portion": "1 bowl sprouts, 1 pav, limited farsan",
+        "kcal": 430,
+        "protein": 19,
+        "carbs": 62,
+        "fat": 11,
+        "diet": "veg"
+       },
+       {
+        "dish": "Chicken curry + rice",
+        "portion": "Chicken 120 g, rice 150 g",
+        "kcal": 470,
+        "protein": 38,
+        "carbs": 55,
+        "fat": 9,
+        "diet": "non-veg"
+       }
+      ]
+     },
+     {
+      "slot": "Afternoon snack",
+      "time": "16:30",
+      "options": [
+       {
+        "dish": "Banana + milk",
+        "portion": "1 banana, milk 200 ml",
+        "kcal": 200,
+        "protein": 8,
+        "carbs": 38,
+        "fat": 3,
+        "diet": "veg"
+       },
+       {
+        "dish": "Roasted chana + orange",
+        "portion": "Chana 25 g, 1 orange",
+        "kcal": 160,
+        "protein": 6,
+        "carbs": 29,
+        "fat": 2,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Evening snack",
+      "time": "18:45",
+      "options": [
+       {
+        "dish": "Greek yoghurt",
+        "portion": "170 g tub",
+        "kcal": 120,
+        "protein": 17,
+        "carbs": 7,
+        "fat": 3,
+        "diet": "veg"
+       },
+       {
+        "dish": "Boiled eggs",
+        "portion": "2 large",
+        "kcal": 156,
+        "protein": 13,
+        "carbs": 1,
+        "fat": 11,
+        "diet": "egg"
+       }
+      ]
+     },
+     {
+      "slot": "Dinner",
+      "time": "19:45",
+      "options": [
+       {
+        "dish": "Soy keema + chapati",
+        "portion": "Soy 150 g, 2 chapati",
+        "kcal": 420,
+        "protein": 31,
+        "carbs": 48,
+        "fat": 8,
+        "diet": "veg"
+       },
+       {
+        "dish": "Pithla + rice + salad",
+        "portion": "Pithla 200 g, rice 120 g, salad",
+        "kcal": 430,
+        "protein": 17,
+        "carbs": 65,
+        "fat": 10,
+        "diet": "veg"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "day": "Sunday",
+    "meals": [
+     {
+      "slot": "Breakfast",
+      "time": "08:00",
+      "options": [
+       {
+        "dish": "Vegetable upma + yoghurt",
+        "portion": "Upma 220 g, yoghurt 150 g",
+        "kcal": 360,
+        "protein": 16,
+        "carbs": 48,
+        "fat": 10,
+        "diet": "veg"
+       },
+       {
+        "dish": "Poha + eggs",
+        "portion": "Poha 200 g, 2 eggs",
+        "kcal": 430,
+        "protein": 19,
+        "carbs": 48,
+        "fat": 16,
+        "diet": "egg"
+       }
+      ]
+     },
+     {
+      "slot": "Lunch",
+      "time": "12:30",
+      "options": [
+       {
+        "dish": "Varan-bhaat + seasonal veg",
+        "portion": "Varan 200 g, rice 150 g, veg",
+        "kcal": 450,
+        "protein": 18,
+        "carbs": 76,
+        "fat": 6,
+        "diet": "veg"
+       },
+       {
+        "dish": "Chicken curry + bhakri",
+        "portion": "Chicken 120 g, bhakri 1",
+        "kcal": 460,
+        "protein": 39,
+        "carbs": 45,
+        "fat": 13,
+        "diet": "non-veg"
+       }
+      ]
+     },
+     {
+      "slot": "Afternoon snack",
+      "time": "16:30",
+      "options": [
+       {
+        "dish": "Fruit + yoghurt",
+        "portion": "1 fruit, yoghurt 100 g",
+        "kcal": 160,
+        "protein": 5,
+        "carbs": 29,
+        "fat": 3,
+        "diet": "veg"
+       },
+       {
+        "dish": "Milk + oats",
+        "portion": "Milk 200 ml, oats 20 g",
+        "kcal": 200,
+        "protein": 10,
+        "carbs": 27,
+        "fat": 5,
+        "diet": "veg"
+       }
+      ]
+     },
+     {
+      "slot": "Evening snack",
+      "time": "18:45",
+      "options": [
+       {
+        "dish": "Soy chunks",
+        "portion": "Cooked soy 120 g",
+        "kcal": 155,
+        "protein": 21,
+        "carbs": 13,
+        "fat": 2,
+        "diet": "veg"
+       },
+       {
+        "dish": "2 boiled eggs",
+        "portion": "2 large",
+        "kcal": 156,
+        "protein": 13,
+        "carbs": 1,
+        "fat": 11,
+        "diet": "egg"
+       }
+      ]
+     },
+     {
+      "slot": "Dinner",
+      "time": "19:45",
+      "options": [
+       {
+        "dish": "Moong dal khichdi + curd",
+        "portion": "Khichdi 250 g, curd 100 g",
+        "kcal": 430,
+        "protein": 18,
+        "carbs": 68,
+        "fat": 9,
+        "diet": "veg"
+       },
+       {
+        "dish": "Zunka + bhakri + salad",
+        "portion": "Zunka 180 g, bhakri 1, salad",
+        "kcal": 460,
+        "protein": 20,
+        "carbs": 65,
+        "fat": 13,
+        "diet": "veg"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "batchPrep": {
+  "session": "Sunday, 2–3 hours",
+  "components": [
+   "Cooked rice or bhakri/chapati portions",
+   "Varan or dal",
+   "Matki/moong usal",
+   "Eggs, chicken thigh or soy chunks according to diet",
+   "Two dry seasonal sabzis"
+  ],
+  "timeline": [
+   {
+    "time": "00:00–00:15",
+    "task": "Wash produce, soak/prepare legumes, label containers and preheat oven if used."
+   },
+   {
+    "time": "00:15–00:45",
+    "task": "Pressure-cook dal and legumes; boil eggs if included."
+   },
+   {
+    "time": "00:30–01:10",
+    "task": "Cook chicken curry or soy chunks; keep raw and cooked foods separate."
+   },
+   {
+    "time": "00:50–01:30",
+    "task": "Cook two dry sabzis and rice; prepare dough if making rotis/bhakri."
+   },
+   {
+    "time": "01:30–02:00",
+    "task": "Portion meals, label dates, rapidly cool in shallow containers, then refrigerate/freeze."
+   },
+   {
+    "time": "02:00–02:30",
+    "task": "Clean surfaces, record portions and freeze Thu–Sat meals flat."
+   }
+  ],
+  "storage": "Cool promptly in shallow containers; refrigerate within 1–2 hours. Keep Mon–Wed portions refrigerated at 5°C or below and freeze Thu–Sat portions. Thaw in the fridge overnight and reheat until steaming hot. Use an insulated lunch bag with an ice pack."
+ },
+ "shopping": {
+  "note": "Indicative AUD estimates only; check current prices and specials. Actual spend varies by store, season, package size and location.",
+  "stores": [
+   {
+    "store": "ALDI / Coles / Woolworths",
+    "items": [
+     {
+      "item": "Rolled oats 1 kg",
+      "estimateAUD": 2.5
+     },
+     {
+      "item": "Eggs 12 pack",
+      "estimateAUD": 5.5,
+      "diet": "egg"
+     },
+     {
+      "item": "Milk 2 L",
+      "estimateAUD": 3.2
+     },
+     {
+      "item": "Plain yoghurt 1 kg",
+      "estimateAUD": 4.5
+     },
+     {
+      "item": "Chicken thigh fillets 1 kg",
+      "estimateAUD": 13.0,
+      "diet": "non-veg"
+     },
+     {
+      "item": "Bananas 1 kg",
+      "estimateAUD": 3.5
+     },
+     {
+      "item": "Seasonal vegetables 2 kg",
+      "estimateAUD": 8
+     },
+     {
+      "item": "Rice 1 kg",
+      "estimateAUD": 2.5
+     },
+     {
+      "item": "Wholemeal bread",
+      "estimateAUD": 2.5
+     },
+     {
+      "item": "Peanuts 500 g",
+      "estimateAUD": 3.5
+     }
+    ]
+   },
+   {
+    "store": "Indian grocery store / local produce market",
+    "items": [
+     {
+      "item": "Toor/moong dal 1 kg",
+      "estimateAUD": 4.5
+     },
+     {
+      "item": "Soy chunks 500 g",
+      "estimateAUD": 3.5
+     },
+     {
+      "item": "Jowar/bajra flour 1 kg",
+      "estimateAUD": 4
+     },
+     {
+      "item": "Poha 1 kg",
+      "estimateAUD": 3
+     },
+     {
+      "item": "Masalas, onions and seasonal greens",
+      "estimateAUD": 5
+     }
+    ]
+   }
+  ]
+ },
+ "gym": {
+  "defaultSplit": [
+   {
+    "day": "Monday",
+    "focus": "Upper A",
+    "exercises": [
+     [
+      "Dumbbell bench press",
+      "3 x 8–12",
+      "90 sec",
+      "RPE 7–8",
+      "Push-ups"
+     ],
+     [
+      "Lat pulldown",
+      "3 x 8–12",
+      "90 sec",
+      "RPE 7–8",
+      "Band rows"
+     ],
+     [
+      "Seated cable row",
+      "3 x 10–12",
+      "75 sec",
+      "RPE 7",
+      "Backpack rows"
+     ],
+     [
+      "Dumbbell shoulder press",
+      "2 x 8–12",
+      "75 sec",
+      "RPE 7",
+      "Pike push-ups"
+     ],
+     [
+      "Lateral raise",
+      "2 x 12–15",
+      "60 sec",
+      "RPE 8",
+      "Water-bottle raises"
+     ],
+     [
+      "Triceps pressdown",
+      "2 x 10–15",
+      "60 sec",
+      "RPE 8",
+      "Close-grip push-ups"
+     ]
+    ]
+   },
+   {
+    "day": "Tuesday",
+    "focus": "Lower A",
+    "exercises": [
+     [
+      "Goblet squat",
+      "3 x 8–12",
+      "120 sec",
+      "RPE 7–8",
+      "Bodyweight squat"
+     ],
+     [
+      "Romanian deadlift",
+      "3 x 8–12",
+      "120 sec",
+      "RPE 7–8",
+      "Hip hinge with backpack"
+     ],
+     [
+      "Leg press",
+      "3 x 10–12",
+      "90 sec",
+      "RPE 7",
+      "Split squat"
+     ],
+     [
+      "Leg curl",
+      "2 x 10–15",
+      "60 sec",
+      "RPE 8",
+      "Glute bridge walkout"
+     ],
+     [
+      "Calf raise",
+      "3 x 12–15",
+      "60 sec",
+      "RPE 8",
+      "Single-leg calf raise"
+     ],
+     [
+      "Plank",
+      "3 x 30–45 sec",
+      "45 sec",
+      "RPE 7",
+      "Knee plank"
+     ]
+    ]
+   },
+   {
+    "day": "Thursday",
+    "focus": "Upper B",
+    "exercises": [
+     [
+      "Incline dumbbell press",
+      "3 x 8–12",
+      "90 sec",
+      "RPE 7–8",
+      "Incline push-ups"
+     ],
+     [
+      "Assisted pull-up / pulldown",
+      "3 x 8–12",
+      "90 sec",
+      "RPE 7–8",
+      "Band pulldown"
+     ],
+     [
+      "One-arm dumbbell row",
+      "3 x 10–12",
+      "75 sec",
+      "RPE 7",
+      "Backpack row"
+     ],
+     [
+      "Machine chest fly",
+      "2 x 12–15",
+      "60 sec",
+      "RPE 8",
+      "Push-up"
+     ],
+     [
+      "Face pull",
+      "2 x 12–15",
+      "60 sec",
+      "RPE 7",
+      "Band pull-apart"
+     ],
+     [
+      "Biceps curl",
+      "2 x 10–15",
+      "60 sec",
+      "RPE 8",
+      "Backpack curl"
+     ]
+    ]
+   },
+   {
+    "day": "Friday",
+    "focus": "Lower B",
+    "exercises": [
+     [
+      "Squat or hack squat",
+      "3 x 8–12",
+      "120 sec",
+      "RPE 7–8",
+      "Tempo bodyweight squat"
+     ],
+     [
+      "Hip thrust",
+      "3 x 8–12",
+      "90 sec",
+      "RPE 7–8",
+      "Glute bridge"
+     ],
+     [
+      "Bulgarian split squat",
+      "2 x 8–10 each",
+      "90 sec",
+      "RPE 7",
+      "Supported split squat"
+     ],
+     [
+      "Leg extension",
+      "2 x 10–15",
+      "60 sec",
+      "RPE 8",
+      "Wall sit"
+     ],
+     [
+      "Calf raise",
+      "3 x 12–15",
+      "60 sec",
+      "RPE 8",
+      "Single-leg calf raise"
+     ],
+     [
+      "Dead bug",
+      "3 x 8–12 each",
+      "45 sec",
+      "RPE 7",
+      "Bird dog"
+     ]
+    ]
+   }
+  ],
+  "progression": "When all sets reach the top of the rep range with good form, add approximately 2.5 kg next session (or the smallest available increment). Keep 1–3 reps in reserve; do not train through pain.",
+  "deload": "Every 6th week, reduce working sets by around 40–50% and keep effort around RPE 6.",
+  "blocks": [
+   {
+    "weeks": "1–4",
+    "focus": "Technique and consistent baseline; start conservatively."
+   },
+   {
+    "weeks": "5–8",
+    "focus": "Gradual overload; week 6 is a deload."
+   },
+   {
+    "weeks": "9–12",
+    "focus": "Progressive overload with controlled form; week 12 review."
+   }
+  ],
+  "recovery": "Aim for 8–10k steps daily as practical, 7–9 hours sleep, and easy walking or mobility on Wednesday/Saturday. Sunday is rest and meal prep.",
+  "schedules": {
+   "3": {
+    "days": [
+     "Monday",
+     "Wednesday",
+     "Friday"
+    ],
+    "note": "Three days: rotate Upper A, Lower A, Upper B, Lower B in order, so each session comes round every 9 to 10 days."
+   },
+   "4": {
+    "days": [
+     "Monday",
+     "Tuesday",
+     "Thursday",
+     "Friday"
+    ],
+    "note": "Four days: Upper A Monday, Lower A Tuesday, Upper B Thursday, Lower B Friday."
+   },
+   "5": {
+    "days": [
+     "Monday",
+     "Tuesday",
+     "Thursday",
+     "Friday",
+     "Saturday"
+    ],
+    "note": "Five days: follow the four-day split and use Saturday for a lighter full-body or weak-point session (about half the usual sets)."
+   }
+  }
+ }
+}
