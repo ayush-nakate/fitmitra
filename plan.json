@@ -1,5 +1,5 @@
 {
- "appVersion": "1.5.0",
+ "appVersion": "1.6.0",
  "dataSchemaVersion": 1,
  "timezone": "Australia/Sydney",
  "currency": "AUD",
@@ -2416,6 +2416,652 @@
     "Make matki usal (see usal) with a spicier, thinner gravy (kat).",
     "Serve in a bowl topped with onion, coriander, lemon and only a small spoon of farsan.",
     "Eat with one pav."
+   ]
+  }
+ },
+ "programmes": {
+  "gym": {
+   "name": "Gym strength training",
+   "short": "Gym",
+   "mode": "strength",
+   "protein": 2.0,
+   "water": 500,
+   "sessionsFrom": "gym"
+  },
+  "home": {
+   "name": "Home bodyweight strength",
+   "short": "Home workout",
+   "mode": "strength",
+   "protein": 2.0,
+   "water": 400,
+   "progression": "When you reach the top of the rep range on every set with good form, move to the harder variation shown. Keep 1–3 reps in reserve.",
+   "deload": "Weeks 6 and 12 are easier weeks: about half the sets.",
+   "blocks": [
+    {
+     "weeks": "1–4",
+     "focus": "Learn the movements; easier variations."
+    },
+    {
+     "weeks": "5–8",
+     "focus": "More reps, slower lowering (3 seconds)."
+    },
+    {
+     "weeks": "9–12",
+     "focus": "Harder variations and shorter rests."
+    }
+   ],
+   "recovery": "Space sessions by a day where possible. Walk on rest days.",
+   "sessions": [
+    {
+     "focus": "Full body A",
+     "exercises": [
+      [
+       "Squat (bodyweight)",
+       "3 x 10–20",
+       "60 sec",
+       "RPE 7–8",
+       "Split squat"
+      ],
+      [
+       "Push-up (knees or incline)",
+       "3 x 6–15",
+       "75 sec",
+       "RPE 8",
+       "Full push-up, then decline push-up"
+      ],
+      [
+       "Glute bridge",
+       "3 x 12–20",
+       "60 sec",
+       "RPE 7",
+       "Single-leg glute bridge"
+      ],
+      [
+       "Backpack row",
+       "3 x 10–15",
+       "60 sec",
+       "RPE 8",
+       "Slower 3-second lowering"
+      ],
+      [
+       "Plank",
+       "3 x 20–45 sec",
+       "45 sec",
+       "RPE 7",
+       "Plank with shoulder taps"
+      ]
+     ]
+    },
+    {
+     "focus": "Full body B",
+     "exercises": [
+      [
+       "Reverse lunge",
+       "3 x 8–12 each",
+       "60 sec",
+       "RPE 7–8",
+       "Bulgarian split squat on a chair"
+      ],
+      [
+       "Pike push-up",
+       "3 x 6–12",
+       "75 sec",
+       "RPE 8",
+       "Feet-elevated pike push-up"
+      ],
+      [
+       "Hip hinge with backpack",
+       "3 x 10–15",
+       "60 sec",
+       "RPE 7",
+       "Single-leg Romanian deadlift"
+      ],
+      [
+       "Chair dips",
+       "3 x 8–15",
+       "60 sec",
+       "RPE 8",
+       "Feet-elevated dips"
+      ],
+      [
+       "Dead bug",
+       "3 x 8–12 each",
+       "45 sec",
+       "RPE 7",
+       "Hollow hold"
+      ]
+     ]
+    }
+   ]
+  },
+  "yoga": {
+   "name": "Yoga",
+   "short": "Yoga",
+   "mode": "timed",
+   "protein": 1.6,
+   "water": 250,
+   "progression": "Each block lengthens the session and the holds. If a session felt easy (RPE 5 or below) twice in a row, try the next block early; if it felt hard (RPE 9+), repeat the week.",
+   "deload": "Weeks 6 and 12: a gentle or restorative week.",
+   "blocks": [
+    {
+     "weeks": "1–4",
+     "focus": "20–25 minutes, holds of 3–5 breaths, learn alignment."
+    },
+    {
+     "weeks": "5–8",
+     "focus": "30–35 minutes, holds of 5–8 breaths, add balance poses."
+    },
+    {
+     "weeks": "9–12",
+     "focus": "40–45 minutes, holds of 8–10 breaths, add stronger variations."
+    }
+   ],
+   "recovery": "Practise on an empty stomach or 2 hours after a meal. Skip any pose that causes pain.",
+   "sessions": [
+    {
+     "focus": "Sun salutation flow",
+     "items": [
+      [
+       "Warm-up: neck, shoulders, cat-cow",
+       "3 min",
+       "4 min",
+       "5 min"
+      ],
+      [
+       "Surya namaskar A",
+       "4 rounds, slow",
+       "6 rounds",
+       "8 rounds + 2 of B"
+      ],
+      [
+       "Standing poses: Tadasana, Trikonasana, Virabhadrasana I and II",
+       "3 breaths each side",
+       "5 breaths each side",
+       "8 breaths each side"
+      ],
+      [
+       "Balance: Vrikshasana (tree)",
+       "20 sec each side",
+       "40 sec each side",
+       "60 sec, eyes half closed"
+      ],
+      [
+       "Cool-down: Paschimottanasana, Shavasana",
+       "5 min",
+       "6 min",
+       "8 min"
+      ]
+     ]
+    },
+    {
+     "focus": "Hips and flexibility",
+     "items": [
+      [
+       "Warm-up: cat-cow, child's pose",
+       "3 min",
+       "4 min",
+       "5 min"
+      ],
+      [
+       "Low lunge (Anjaneyasana) and lizard",
+       "3 breaths each side",
+       "6 breaths",
+       "10 breaths"
+      ],
+      [
+       "Baddha Konasana and Malasana",
+       "30 sec each",
+       "60 sec each",
+       "90 sec each"
+      ],
+      [
+       "Pigeon (or figure-4 on back)",
+       "30 sec each side",
+       "60 sec",
+       "90 sec"
+      ],
+      [
+       "Supine twist and Shavasana",
+       "5 min",
+       "6 min",
+       "8 min"
+      ]
+     ]
+    },
+    {
+     "focus": "Core and strength",
+     "items": [
+      [
+       "Warm-up: Surya namaskar",
+       "2 rounds",
+       "3 rounds",
+       "4 rounds"
+      ],
+      [
+       "Plank to Chaturanga (knees ok)",
+       "3 × 15 sec",
+       "3 × 30 sec",
+       "3 × 45 sec"
+      ],
+      [
+       "Navasana (boat)",
+       "3 × 10 sec",
+       "3 × 20 sec",
+       "3 × 30 sec"
+      ],
+      [
+       "Setu Bandhasana (bridge)",
+       "3 × 5 breaths",
+       "3 × 8 breaths",
+       "Chakrasana prep or 3 × 10 breaths"
+      ],
+      [
+       "Pranayama: Anulom-vilom, then Shavasana",
+       "5 min",
+       "7 min",
+       "10 min"
+      ]
+     ]
+    }
+   ]
+  },
+  "pilates": {
+   "name": "Mat Pilates",
+   "short": "Pilates",
+   "mode": "timed",
+   "protein": 1.6,
+   "water": 300,
+   "progression": "Move from beginner to intermediate versions each block: more reps, longer holds and legs further from the body. Quality first: stop a set when your lower back lifts or form slips.",
+   "deload": "Weeks 6 and 12: fewer reps and a focus on breathing and control.",
+   "blocks": [
+    {
+     "weeks": "1–4",
+     "focus": "Beginner versions, 6–8 reps, knees bent."
+    },
+    {
+     "weeks": "5–8",
+     "focus": "Intermediate versions, 8–10 reps."
+    },
+    {
+     "weeks": "9–12",
+     "focus": "Advanced versions, 10–12 reps, straighter legs."
+    }
+   ],
+   "recovery": "Pilates works well daily if sessions alternate. Walk on other days.",
+   "sessions": [
+    {
+     "focus": "Core foundations",
+     "items": [
+      [
+       "Breathing and pelvic tilts",
+       "2 min",
+       "2 min",
+       "2 min"
+      ],
+      [
+       "The Hundred",
+       "50 beats, knees bent",
+       "80 beats, tabletop legs",
+       "100 beats, legs at 45°"
+      ],
+      [
+       "Single-leg stretch",
+       "6 each side",
+       "8 each side",
+       "10 each side + double-leg stretch"
+      ],
+      [
+       "Roll-up (use hands if needed)",
+       "6 reps",
+       "8 reps",
+       "10 reps"
+      ],
+      [
+       "Spine stretch and saw",
+       "6 reps each",
+       "8 reps each",
+       "10 reps each"
+      ]
+     ]
+    },
+    {
+     "focus": "Hips, glutes and back",
+     "items": [
+      [
+       "Shoulder bridge",
+       "8 reps",
+       "10 reps, 3 sec hold",
+       "10 reps single leg each side"
+      ],
+      [
+       "Side-lying leg series (lifts, circles)",
+       "8 each side",
+       "12 each side",
+       "15 each side + ankle weight"
+      ],
+      [
+       "Clam",
+       "10 each side",
+       "15 each side",
+       "15 each side with band"
+      ],
+      [
+       "Swan prep",
+       "6 reps",
+       "8 reps",
+       "10 reps, full swan"
+      ],
+      [
+       "Swimming",
+       "20 sec",
+       "30 sec",
+       "45 sec"
+      ]
+     ]
+    },
+    {
+     "focus": "Full body flow",
+     "items": [
+      [
+       "Roll-down standing",
+       "4 reps",
+       "6 reps",
+       "8 reps"
+      ],
+      [
+       "Leg pull front (plank)",
+       "3 × 15 sec",
+       "3 × 30 sec",
+       "3 × 45 sec with leg lifts"
+      ],
+      [
+       "Criss-cross",
+       "8 each side",
+       "10 each side",
+       "12 each side, slow"
+      ],
+      [
+       "Teaser prep",
+       "4 reps",
+       "6 reps",
+       "8 reps, full teaser"
+      ],
+      [
+       "Mermaid stretch",
+       "3 each side",
+       "4 each side",
+       "5 each side"
+      ]
+     ]
+    }
+   ]
+  },
+  "aerobics": {
+   "name": "Aerobics, Zumba or dance",
+   "short": "Aerobics",
+   "mode": "timed",
+   "protein": 1.8,
+   "water": 500,
+   "progression": "Build time first, then intensity. Use the talk test: in blocks 1–2 you should be able to speak in short sentences; block 3 adds harder bursts where speaking is difficult.",
+   "deload": "Weeks 6 and 12: shorter, easier sessions.",
+   "blocks": [
+    {
+     "weeks": "1–4",
+     "focus": "20–30 minutes at a moderate pace (RPE 5–6)."
+    },
+    {
+     "weeks": "5–8",
+     "focus": "30–40 minutes, add high-energy songs (RPE 6–7)."
+    },
+    {
+     "weeks": "9–12",
+     "focus": "40–50 minutes with intervals (RPE 7–8)."
+    }
+   ],
+   "recovery": "Wear supportive shoes. Low-impact moves (no jumping) protect knees and shins.",
+   "sessions": [
+    {
+     "focus": "Steady cardio",
+     "items": [
+      [
+       "Warm-up marching and arm circles",
+       "5 min",
+       "5 min",
+       "5 min"
+      ],
+      [
+       "Low-impact routine (step-touch, grapevine, knee lifts)",
+       "15 min",
+       "25 min",
+       "30 min"
+      ],
+      [
+       "Cool-down and stretch",
+       "5 min",
+       "5 min",
+       "8 min"
+      ]
+     ]
+    },
+    {
+     "focus": "Dance or Zumba",
+     "items": [
+      [
+       "Warm-up",
+       "5 min",
+       "5 min",
+       "5 min"
+      ],
+      [
+       "Dance or Zumba class or video",
+       "15–20 min",
+       "25–30 min",
+       "35–40 min"
+      ],
+      [
+       "Stretch",
+       "5 min",
+       "5 min",
+       "5 min"
+      ]
+     ]
+    },
+    {
+     "focus": "Interval cardio",
+     "items": [
+      [
+       "Warm-up",
+       "5 min",
+       "5 min",
+       "5 min"
+      ],
+      [
+       "Intervals: fast moves / easy marching",
+       "6 × (30 s / 60 s)",
+       "8 × (40 s / 50 s)",
+       "10 × (45 s / 45 s)"
+      ],
+      [
+       "Easy cardio to finish",
+       "5 min",
+       "10 min",
+       "10 min"
+      ],
+      [
+       "Stretch",
+       "5 min",
+       "5 min",
+       "5 min"
+      ]
+     ]
+    }
+   ]
+  },
+  "running": {
+   "name": "Walking and running",
+   "short": "Run",
+   "mode": "timed",
+   "protein": 1.8,
+   "water": 500,
+   "progression": "A run-walk plan towards 5 km. Repeat a week if you could not finish it comfortably; never increase total weekly time by more than about 10–15%.",
+   "deload": "Weeks 6 and 12: cut each session by about a third.",
+   "blocks": [
+    {
+     "weeks": "1–4",
+     "focus": "Run-walk intervals (mostly walking)."
+    },
+    {
+     "weeks": "5–8",
+     "focus": "Longer running intervals."
+    },
+    {
+     "weeks": "9–12",
+     "focus": "Continuous easy running, 20–30 minutes."
+    }
+   ],
+   "recovery": "Run at a pace where you can talk. Rest a day between runs; walk on other days.",
+   "sessions": [
+    {
+     "focus": "Easy run-walk",
+     "items": [
+      [
+       "Brisk walk warm-up",
+       "5 min",
+       "5 min",
+       "5 min"
+      ],
+      [
+       "Main set",
+       "8 × (1 min jog / 1½ min walk)",
+       "5 × (3 min jog / 1 min walk)",
+       "20–25 min continuous easy jog"
+      ],
+      [
+       "Walk cool-down and calf stretch",
+       "5 min",
+       "5 min",
+       "5 min"
+      ]
+     ]
+    },
+    {
+     "focus": "Steady run",
+     "items": [
+      [
+       "Brisk walk warm-up",
+       "5 min",
+       "5 min",
+       "5 min"
+      ],
+      [
+       "Main set",
+       "6 × (90 s jog / 2 min walk)",
+       "3 × (6 min jog / 90 s walk)",
+       "25–30 min continuous easy jog"
+      ],
+      [
+       "Walk cool-down",
+       "5 min",
+       "5 min",
+       "5 min"
+      ]
+     ]
+    },
+    {
+     "focus": "Long easy",
+     "items": [
+      [
+       "Warm-up walk",
+       "5 min",
+       "5 min",
+       "5 min"
+      ],
+      [
+       "Main set",
+       "30 min walk with 1 min jogs every 5 min",
+       "30 min: 8 min jog / 2 min walk × 3",
+       "5 km at easy pace (walk breaks fine)"
+      ],
+      [
+       "Cool-down and stretch",
+       "5 min",
+       "5 min",
+       "5 min"
+      ]
+     ]
+    }
+   ]
+  },
+  "cycling": {
+   "name": "Cycling or swimming",
+   "short": "Cardio",
+   "mode": "timed",
+   "protein": 1.8,
+   "water": 500,
+   "progression": "Add about 5 minutes per week until the block target, then add one harder effort each week. Keep most sessions at a conversational pace.",
+   "deload": "Weeks 6 and 12: about a third less time.",
+   "blocks": [
+    {
+     "weeks": "1–4",
+     "focus": "20–30 minutes easy."
+    },
+    {
+     "weeks": "5–8",
+     "focus": "30–45 minutes, one session with intervals."
+    },
+    {
+     "weeks": "9–12",
+     "focus": "45–60 minutes, intervals and one longer session."
+    }
+   ],
+   "recovery": "Swimming: rest at the wall whenever needed. Cycling: wear a helmet and lights.",
+   "sessions": [
+    {
+     "focus": "Easy endurance",
+     "items": [
+      [
+       "Easy warm-up",
+       "5 min",
+       "5 min",
+       "5 min"
+      ],
+      [
+       "Steady effort (RPE 5–6)",
+       "15–20 min",
+       "25–35 min",
+       "40–50 min"
+      ],
+      [
+       "Easy cool-down",
+       "5 min",
+       "5 min",
+       "5 min"
+      ]
+     ]
+    },
+    {
+     "focus": "Intervals",
+     "items": [
+      [
+       "Easy warm-up",
+       "5 min",
+       "8 min",
+       "10 min"
+      ],
+      [
+       "Hard / easy repeats",
+       "5 × (1 min hard / 2 min easy)",
+       "6 × (2 min / 2 min)",
+       "6 × (3 min / 2 min)"
+      ],
+      [
+       "Easy cool-down",
+       "5 min",
+       "5 min",
+       "5 min"
+      ]
+     ]
+    }
    ]
   }
  }

@@ -1,4 +1,4 @@
-# FitMitra PWA (v1.5.0)
+# FitMitra PWA (v1.6.0)
 
 ## Files
 - index.html
@@ -44,6 +44,12 @@ You can use GitHub Pages for free HTTPS hosting.
 1. Change the files.
 2. Bump `CACHE_NAME` in `service-worker.js` and `APP_VERSION` in `index.html`.
 3. Push. Installed apps pick up the new version the next time they open online (or via Settings → Check for app update).
+
+## Changes in 1.6.0
+- Choose your exercise type in setup (and later in Settings): gym, home bodyweight, yoga, Pilates, aerobics/Zumba/dance, walking and running, cycling or swimming, or none.
+- Each type has its own 12-week programme in three blocks, with its own progression: weights and reps (gym), harder variations (home), longer holds and sessions (yoga), beginner-to-advanced versions (Pilates), time then intensity (aerobics, cycling/swimming), and a run-walk plan towards 5 km (running).
+- Timed sessions are logged as minutes and effort (RPE); if two sessions in a row feel easy, the app suggests the next block's targets, and a very hard session means repeat the week.
+- Protein and workout-day water follow the type (for example 2.0 g/kg for strength, 1.8 for cardio, 1.6 for yoga and Pilates).
 
 ## Changes in 1.5.0
 - Gym is now optional: the first setup question asks whether you go to the gym. If not, the Gym tab, gym days, workout snacks, gym water bonus and gym calendar reminders are hidden, and protein is set at 1.6 g/kg instead of 2.0 g/kg.
