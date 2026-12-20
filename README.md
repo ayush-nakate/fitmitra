@@ -1,4 +1,4 @@
-# FitMitra PWA (v1.1.1)
+# FitMitra PWA (v1.2.0)
 
 ## Files
 - index.html
@@ -7,7 +7,8 @@
 - plan.json
 - foods.json
 - quotes.json
-- icon-180.png and icon-512.png (PWA icons)
+- icon-180.png, icon-192.png, icon-512.png, icon-maskable-512.png (app icons)
+- splash-*.png (iPhone launch screens, 9 sizes)
 
 ## Test locally
 A service worker requires HTTPS or localhost. Do not open index.html as a file:// URL.
@@ -43,6 +44,15 @@ You can use GitHub Pages for free HTTPS hosting.
 1. Change the files.
 2. Bump `CACHE_NAME` in `service-worker.js` and `APP_VERSION` in `index.html`.
 3. Push. Installed apps pick up the new version the next time they open online (or via Settings → Check for app update).
+
+## Changes in 1.2.0
+- Meal plan portions scale to your calorie target (toggle on the Diet screen), with a protein top-up suggestion.
+- Session logger on the Gym screen: pre-fills last time's weights and tells you when to add 2.5 kg; deload and Saturday light sessions halve the sets.
+- Weekly check-in on Progress: compares this week's and last week's average weight with the healthy pace for your goal and offers a ±100–150 kcal adjustment.
+- Favourites (★), recent foods and "Copy yesterday" on the Log screen.
+- New full-bleed app icon, maskable Android icon, iPhone launch screens, and a light theme (Settings → Appearance).
+- Steps and sleep logging with 14-day charts (enter them from the Health app).
+- Database upgraded to version 2 (adds a store for steps and sleep). Existing data is kept.
 
 ## Changes in 1.1.1
 - Checked every food and meal-plan figure against standard nutrition tables (USDA FoodData Central, Indian Food Composition Tables and Australian pack labels); 14 foods and 70 meal options corrected so meal totals now match their ingredients.

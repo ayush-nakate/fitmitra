@@ -1,6 +1,6 @@
 // FitMitra service worker. Bump CACHE_NAME on every release so phones pick up the new files.
-const CACHE_NAME = "fitmitra-v1.1.1";
-const FILES = ["./", "./index.html", "./manifest.json", "./plan.json", "./foods.json", "./quotes.json", "./icon-180.png", "./icon-512.png"];
+const CACHE_NAME = "fitmitra-v1.2.0";
+const FILES = ["./", "./index.html", "./manifest.json", "./plan.json", "./foods.json", "./quotes.json", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png"];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(FILES.map(f => new Request(f, { cache: "reload" })))));
