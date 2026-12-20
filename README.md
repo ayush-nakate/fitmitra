@@ -1,4 +1,4 @@
-# FitMitra PWA (v1.3.1)
+# FitMitra PWA (v1.4.0)
 
 ## Files
 - index.html
@@ -44,6 +44,14 @@ You can use GitHub Pages for free HTTPS hosting.
 1. Change the files.
 2. Bump `CACHE_NAME` in `service-worker.js` and `APP_VERSION` in `index.html`.
 3. Push. Installed apps pick up the new version the next time they open online (or via Settings → Check for app update).
+
+## Changes in 1.4.0
+- Uni-day packed lunch mode: tick "Uni / work day" for a weekday in Settings → Weekly schedule; lunch shows options that pack well, with a reheat/cold note.
+- Missed-day catch-up: sessions follow what you actually completed, so a missed session moves to your next gym day. "I can't train today" can also move it to tomorrow.
+- "Your week" summary on Progress (calories, protein, gym sessions, weight, water, steps, sleep), shareable as an image; Sunday reminder on Today.
+- Recipe cards for every cooked dish in the meal plan, with your scaled portion.
+- My own meals: add your own recipes or mess/canteen meals as options in any slot (kept at their set portion).
+- Marathi/Hindi (Devanagari) names for all foods and meal-plan dishes, searchable; toggle on the Diet screen.
 
 ## Changes in 1.3.1
 - One-tap "Save to Files": opens the iOS share sheet with FitMitra-backup.json so you can save it into a FitMitra folder in On My iPhone (choose Replace to overwrite the previous copy). Falls back to a normal download on computers.

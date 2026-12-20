@@ -1,5 +1,5 @@
 {
- "appVersion": "1.3.1",
+ "appVersion": "1.4.0",
  "dataSchemaVersion": 1,
  "timezone": "Australia/Sydney",
  "currency": "AUD",
@@ -93,7 +93,11 @@
          "Onions": 50.0,
          "Cooking oil": 10.0,
          "Plain yoghurt / curd": 150.0
-        }
+        },
+        "mr": "भाजी पोहे + दही",
+        "recipes": [
+         "poha"
+        ]
        },
        {
         "dish": "2-egg bhurji + chapati",
@@ -109,7 +113,12 @@
          "Onions": 40,
          "Tomatoes": 40,
          "Wheat atta": 35
-        }
+        },
+        "mr": "अंडा भुर्जी + चपाती",
+        "recipes": [
+         "egg_bhurji",
+         "chapati"
+        ]
        }
       ]
      },
@@ -130,7 +139,15 @@
          "Toor dal": 50,
          "Vegetables": 100,
          "Cooking oil": 4
-        }
+        },
+        "mr": "वरण-भात + कोबीची भाजी",
+        "recipes": [
+         "varan",
+         "rice",
+         "sabzi"
+        ],
+        "packable": true,
+        "packNote": "Reheat until steaming hot"
        },
        {
         "dish": "Matki usal + jowar bhakri",
@@ -145,7 +162,14 @@
          "Onions": 30,
          "Cooking oil": 6,
          "Jowar / bajra flour": 60
-        }
+        },
+        "mr": "मटकी उसळ + ज्वारीची भाकरी",
+        "recipes": [
+         "usal",
+         "bhakri"
+        ],
+        "packable": true,
+        "packNote": "Reheat until steaming hot"
        }
       ]
      },
@@ -164,7 +188,9 @@
         "ingredients": {
          "Bananas": 1,
          "Peanuts": 15.0
-        }
+        },
+        "mr": "केळं + भाजलेले शेंगदाणे",
+        "recipes": []
        },
        {
         "dish": "Toast + curd",
@@ -177,7 +203,9 @@
         "ingredients": {
          "Wholemeal bread (slices)": 1,
          "Plain yoghurt / curd": 100
-        }
+        },
+        "mr": "टोस्ट + दही",
+        "recipes": []
        }
       ]
      },
@@ -197,7 +225,12 @@
          "Soy chunks": 39.6,
          "Onions": 40,
          "Tomatoes": 40
-        }
+        },
+        "mr": "सोया चाट",
+        "recipes": [
+         "soy",
+         "soy_chaat"
+        ]
        },
        {
         "dish": "Milk + boiled eggs",
@@ -210,7 +243,11 @@
         "ingredients": {
          "Milk": 250.0,
          "Eggs": 2
-        }
+        },
+        "mr": "दूध + उकडलेली अंडी",
+        "recipes": [
+         "boiled_egg"
+        ]
        }
       ]
      },
@@ -233,7 +270,13 @@
          "Cooking oil": 9,
          "Jowar / bajra flour": 45,
          "Vegetables": 100
-        }
+        },
+        "mr": "चिकन रस्सा + भाकरी + भाजी",
+        "recipes": [
+         "chicken",
+         "bhakri",
+         "sabzi"
+        ]
        },
        {
         "dish": "Pithla + chapati + salad",
@@ -249,7 +292,13 @@
          "Cooking oil": 8,
          "Wheat atta": 70,
          "Salad vegetables": 100
-        }
+        },
+        "mr": "पिठलं + चपाती + कोशिंबीर",
+        "recipes": [
+         "pithla",
+         "chapati",
+         "salad"
+        ]
        }
       ]
      }
@@ -275,7 +324,11 @@
          "Vegetables": 44.0,
          "Cooking oil": 8.8,
          "High-protein Greek yoghurt": 150.0
-        }
+        },
+        "mr": "उपमा + ग्रीक योगर्ट",
+        "recipes": [
+         "upma"
+        ]
        },
        {
         "dish": "Thalipeeth + curd",
@@ -289,7 +342,11 @@
          "Thalipeeth bhajani flour": 70,
          "Cooking oil": 5,
          "Plain yoghurt / curd": 150.0
-        }
+        },
+        "mr": "थालीपीठ + दही",
+        "recipes": [
+         "thalipeeth"
+        ]
        }
       ]
      },
@@ -310,7 +367,15 @@
          "Rice": 52.5,
          "Salad vegetables": 70.0,
          "Cooking oil": 2.5
-        }
+        },
+        "mr": "चिकन राइस बाऊल + कोशिंबीर",
+        "recipes": [
+         "chicken_plain",
+         "rice",
+         "salad"
+        ],
+        "packable": true,
+        "packNote": "Fine cold or reheated"
        },
        {
         "dish": "Chole + rice",
@@ -326,7 +391,14 @@
          "Tomatoes": 40,
          "Cooking oil": 8,
          "Rice": 42.0
-        }
+        },
+        "mr": "छोले + भात",
+        "recipes": [
+         "chole",
+         "rice"
+        ],
+        "packable": true,
+        "packNote": "Fine cold or reheated"
        }
       ]
      },
@@ -345,7 +417,9 @@
         "ingredients": {
          "Bananas": 1,
          "Milk": 200
-        }
+        },
+        "mr": "केळं + दूध",
+        "recipes": []
        },
        {
         "dish": "Apple + peanuts",
@@ -358,7 +432,9 @@
         "ingredients": {
          "Seasonal fruit": 1,
          "Peanuts": 20
-        }
+        },
+        "mr": "सफरचंद + शेंगदाणे",
+        "recipes": []
        }
       ]
      },
@@ -379,7 +455,11 @@
          "Cooking oil": 3.0,
          "Onions": 20.0,
          "Tomatoes": 20.0
-        }
+        },
+        "mr": "अंडा भुर्जी",
+        "recipes": [
+         "egg_bhurji"
+        ]
        },
        {
         "dish": "Soy chunks",
@@ -391,7 +471,11 @@
         "diet": "veg",
         "ingredients": {
          "Soy chunks": 49.5
-        }
+        },
+        "mr": "सोया चंक्स",
+        "recipes": [
+         "soy"
+        ]
        }
       ]
      },
@@ -412,7 +496,13 @@
          "Cooking oil": 10,
          "Jowar / bajra flour": 60,
          "Vegetables": 100
-        }
+        },
+        "mr": "आमटी + भाकरी + फरसबीची भाजी",
+        "recipes": [
+         "amti",
+         "bhakri",
+         "sabzi"
+        ]
        },
        {
         "dish": "Paneer bhurji + chapati",
@@ -428,7 +518,12 @@
          "Onions": 40,
          "Tomatoes": 40,
          "Cooking oil": 2.5
-        }
+        },
+        "mr": "पनीर भुर्जी + चपाती",
+        "recipes": [
+         "paneer_bhurji",
+         "chapati"
+        ]
        }
       ]
      }
@@ -453,7 +548,11 @@
          "Rolled oats": 40,
          "High-protein Greek yoghurt": 170.0,
          "Seasonal fruit": 0.5
-        }
+        },
+        "mr": "ओव्हरनाइट ओट्स + योगर्ट",
+        "recipes": [
+         "oats"
+        ]
        },
        {
         "dish": "Kanda poha + boiled egg",
@@ -468,7 +567,12 @@
          "Onions": 44.0,
          "Cooking oil": 8.8,
          "Eggs": 1
-        }
+        },
+        "mr": "कांदा पोहे + उकडलेलं अंडं",
+        "recipes": [
+         "poha",
+         "boiled_egg"
+        ]
        }
       ]
      },
@@ -490,7 +594,15 @@
          "Cooking oil": 9.0,
          "Jowar / bajra flour": 60,
          "Salad vegetables": 100
-        }
+        },
+        "mr": "झुणका + भाकरी + कोशिंबीर",
+        "recipes": [
+         "zunka",
+         "bhakri",
+         "salad"
+        ],
+        "packable": true,
+        "packNote": "Reheat until steaming hot"
        },
        {
         "dish": "Dal rice + curd",
@@ -504,7 +616,14 @@
          "Toor dal": 50,
          "Rice": 52.5,
          "Plain yoghurt / curd": 100
-        }
+        },
+        "mr": "डाळ-भात + दही",
+        "recipes": [
+         "varan",
+         "rice"
+        ],
+        "packable": true,
+        "packNote": "Reheat until steaming hot"
        }
       ]
      },
@@ -523,7 +642,9 @@
         "ingredients": {
          "Bananas": 1,
          "Plain yoghurt / curd": 100
-        }
+        },
+        "mr": "केळं + योगर्ट",
+        "recipes": []
        },
        {
         "dish": "Toast + peanut butter",
@@ -536,7 +657,9 @@
         "ingredients": {
          "Wholemeal bread (slices)": 2,
          "Peanut butter": 10
-        }
+        },
+        "mr": "टोस्ट + पीनट बटर",
+        "recipes": []
        }
       ]
      },
@@ -555,7 +678,11 @@
         "ingredients": {
          "Tuna 95 g can": 1,
          "Wholemeal bread (slices)": 2
-        }
+        },
+        "mr": "ट्यूना सँडविच",
+        "recipes": [
+         "tuna"
+        ]
        },
        {
         "dish": "Soy and veg stir-fry",
@@ -569,7 +696,12 @@
          "Soy chunks": 39.6,
          "Vegetables": 100,
          "Cooking oil": 4
-        }
+        },
+        "mr": "सोया व भाज्या परतलेल्या",
+        "recipes": [
+         "soy",
+         "stirfry"
+        ]
        }
       ]
      },
@@ -591,7 +723,12 @@
          "Tomatoes": 40,
          "Cooking oil": 7.0,
          "Rice": 45.5
-        }
+        },
+        "mr": "अंडा करी + भात",
+        "recipes": [
+         "egg_curry",
+         "rice"
+        ]
        },
        {
         "dish": "Moong usal + chapati",
@@ -606,7 +743,12 @@
          "Onions": 30,
          "Cooking oil": 6,
          "Wheat atta": 70
-        }
+        },
+        "mr": "मूग उसळ + चपाती",
+        "recipes": [
+         "usal",
+         "chapati"
+        ]
        }
       ]
      }
@@ -633,7 +775,11 @@
          "Onions": 20.0,
          "Tomatoes": 20.0,
          "Plain yoghurt / curd": 100
-        }
+        },
+        "mr": "बेसन चिला + दही",
+        "recipes": [
+         "chilla"
+        ]
        },
        {
         "dish": "Upma + 2 egg whites",
@@ -648,7 +794,11 @@
          "Vegetables": 44.0,
          "Cooking oil": 8.8,
          "Eggs": 2
-        }
+        },
+        "mr": "उपमा + २ अंड्यांचे पांढरे",
+        "recipes": [
+         "upma"
+        ]
        }
       ]
      },
@@ -669,7 +819,14 @@
          "Onions": 30,
          "Cooking oil": 6,
          "Rice": 52.5
-        }
+        },
+        "mr": "मटकी उसळ + भात",
+        "recipes": [
+         "usal",
+         "rice"
+        ],
+        "packable": true,
+        "packNote": "Fine cold or reheated"
        },
        {
         "dish": "Chicken curry + chapati",
@@ -685,7 +842,14 @@
          "Tomatoes": 40,
          "Cooking oil": 5,
          "Wheat atta": 70
-        }
+        },
+        "mr": "चिकन रस्सा + चपाती",
+        "recipes": [
+         "chicken",
+         "chapati"
+        ],
+        "packable": true,
+        "packNote": "Reheat until steaming hot"
        }
       ]
      },
@@ -704,7 +868,9 @@
         "ingredients": {
          "Bananas": 1,
          "Roasted chana": 25.0
-        }
+        },
+        "mr": "केळं + भाजके चणे",
+        "recipes": []
        },
        {
         "dish": "Milk + dates",
@@ -717,7 +883,9 @@
         "ingredients": {
          "Milk": 200,
          "Medjool dates": 2
-        }
+        },
+        "mr": "दूध + खजूर",
+        "recipes": []
        }
       ]
      },
@@ -736,7 +904,11 @@
         "ingredients": {
          "Eggs": 2,
          "Milk": 150.0
-        }
+        },
+        "mr": "२ उकडलेली अंडी + दूध",
+        "recipes": [
+         "boiled_egg"
+        ]
        },
        {
         "dish": "Soy chunk salad",
@@ -749,7 +921,13 @@
         "ingredients": {
          "Soy chunks": 42.9,
          "Salad vegetables": 100
-        }
+        },
+        "mr": "सोया कोशिंबीर",
+        "recipes": [
+         "soy",
+         "soy_chaat",
+         "salad"
+        ]
        }
       ]
      },
@@ -771,7 +949,13 @@
          "Cooking oil": 12,
          "Jowar / bajra flour": 60,
          "Vegetables": 100
-        }
+        },
+        "mr": "पिठलं + भाकरी + भाजी",
+        "recipes": [
+         "pithla",
+         "bhakri",
+         "sabzi"
+        ]
        },
        {
         "dish": "Dal khichdi + yoghurt",
@@ -785,7 +969,11 @@
          "Rice": 45.0,
          "Moong dal": 30.0,
          "Plain yoghurt / curd": 100
-        }
+        },
+        "mr": "डाळ खिचडी + दही",
+        "recipes": [
+         "khichdi"
+        ]
        }
       ]
      }
@@ -811,7 +999,12 @@
          "Onions": 40,
          "Cooking oil": 8,
          "Eggs": 2
-        }
+        },
+        "mr": "पोहे + उकडलेली अंडी",
+        "recipes": [
+         "poha",
+         "boiled_egg"
+        ]
        },
        {
         "dish": "Oats + milk + banana",
@@ -825,7 +1018,9 @@
          "Rolled oats": 40,
          "Milk": 200,
          "Bananas": 1
-        }
+        },
+        "mr": "ओट्स + दूध + केळं",
+        "recipes": []
        }
       ]
      },
@@ -846,7 +1041,14 @@
          "Rice": 52.5,
          "Vegetables": 70.0,
          "Cooking oil": 2.8
-        }
+        },
+        "mr": "चिकन राइस बाऊल",
+        "recipes": [
+         "chicken_plain",
+         "rice"
+        ],
+        "packable": true,
+        "packNote": "Fine cold or reheated"
        },
        {
         "dish": "Chana masala + bhakri",
@@ -862,7 +1064,14 @@
          "Tomatoes": 40,
          "Cooking oil": 8,
          "Jowar / bajra flour": 60
-        }
+        },
+        "mr": "चणा मसाला + भाकरी",
+        "recipes": [
+         "chole",
+         "bhakri"
+        ],
+        "packable": true,
+        "packNote": "Reheat until steaming hot"
        }
       ]
      },
@@ -881,7 +1090,9 @@
         "ingredients": {
          "Seasonal fruit": 1,
          "Peanuts": 20
-        }
+        },
+        "mr": "फळ + शेंगदाणे",
+        "recipes": []
        },
        {
         "dish": "Curd + banana",
@@ -894,7 +1105,9 @@
         "ingredients": {
          "Plain yoghurt / curd": 150.0,
          "Bananas": 0.5
-        }
+        },
+        "mr": "दही + केळं",
+        "recipes": []
        }
       ]
      },
@@ -912,7 +1125,11 @@
         "diet": "veg",
         "ingredients": {
          "Soy chunks": 49.5
-        }
+        },
+        "mr": "सोया चंक्स",
+        "recipes": [
+         "soy"
+        ]
        },
        {
         "dish": "Egg bhurji",
@@ -927,7 +1144,11 @@
          "Cooking oil": 3.0,
          "Onions": 20.0,
          "Tomatoes": 20.0
-        }
+        },
+        "mr": "अंडा भुर्जी",
+        "recipes": [
+         "egg_bhurji"
+        ]
        }
       ]
      },
@@ -948,7 +1169,13 @@
          "Cooking oil": 10,
          "Rice": 45.5,
          "Vegetables": 100
-        }
+        },
+        "mr": "आमटी + भात + भाजी",
+        "recipes": [
+         "amti",
+         "rice",
+         "sabzi"
+        ]
        },
        {
         "dish": "Chicken + sweet potato",
@@ -962,7 +1189,12 @@
          "Chicken thigh fillets": 162.0,
          "Sweet potato": 198.0,
          "Cooking oil": 2.5
-        }
+        },
+        "mr": "चिकन + रताळं",
+        "recipes": [
+         "chicken_plain",
+         "sweet_potato"
+        ]
        }
       ]
      }
@@ -987,7 +1219,11 @@
          "Thalipeeth bhajani flour": 70,
          "Cooking oil": 5,
          "Plain yoghurt / curd": 150.0
-        }
+        },
+        "mr": "थालीपीठ + दही",
+        "recipes": [
+         "thalipeeth"
+        ]
        },
        {
         "dish": "Egg bhurji toast",
@@ -1003,7 +1239,11 @@
          "Onions": 20.0,
          "Tomatoes": 20.0,
          "Wholemeal bread (slices)": 2
-        }
+        },
+        "mr": "अंडा भुर्जी टोस्ट",
+        "recipes": [
+         "egg_bhurji"
+        ]
        }
       ]
      },
@@ -1025,7 +1265,13 @@
          "Farsan": 20,
          "Onions": 30,
          "Cooking oil": 8
-        }
+        },
+        "mr": "मिसळ (कमी फरसाण) + पाव",
+        "recipes": [
+         "misal"
+        ],
+        "packable": false,
+        "packNote": "Reheat until steaming hot"
        },
        {
         "dish": "Chicken curry + rice",
@@ -1041,7 +1287,14 @@
          "Tomatoes": 40,
          "Cooking oil": 5,
          "Rice": 52.5
-        }
+        },
+        "mr": "चिकन रस्सा + भात",
+        "recipes": [
+         "chicken",
+         "rice"
+        ],
+        "packable": true,
+        "packNote": "Reheat until steaming hot"
        }
       ]
      },
@@ -1060,7 +1313,9 @@
         "ingredients": {
          "Bananas": 1,
          "Milk": 200
-        }
+        },
+        "mr": "केळं + दूध",
+        "recipes": []
        },
        {
         "dish": "Roasted chana + orange",
@@ -1073,7 +1328,9 @@
         "ingredients": {
          "Roasted chana": 25.0,
          "Seasonal fruit": 1
-        }
+        },
+        "mr": "भाजके चणे + संत्रं",
+        "recipes": []
        }
       ]
      },
@@ -1091,7 +1348,9 @@
         "diet": "veg",
         "ingredients": {
          "High-protein Greek yoghurt": 170.0
-        }
+        },
+        "mr": "ग्रीक योगर्ट",
+        "recipes": []
        },
        {
         "dish": "Boiled eggs",
@@ -1103,7 +1362,11 @@
         "diet": "egg",
         "ingredients": {
          "Eggs": 2
-        }
+        },
+        "mr": "उकडलेली अंडी",
+        "recipes": [
+         "boiled_egg"
+        ]
        }
       ]
      },
@@ -1125,7 +1388,13 @@
          "Onions": 40,
          "Tomatoes": 40,
          "Wheat atta": 70
-        }
+        },
+        "mr": "सोया खिमा + चपाती",
+        "recipes": [
+         "soy",
+         "soy_keema",
+         "chapati"
+        ]
        },
        {
         "dish": "Pithla + rice + salad",
@@ -1141,7 +1410,13 @@
          "Cooking oil": 8,
          "Rice": 42.0,
          "Salad vegetables": 100
-        }
+        },
+        "mr": "पिठलं + भात + कोशिंबीर",
+        "recipes": [
+         "pithla",
+         "rice",
+         "salad"
+        ]
        }
       ]
      }
@@ -1167,7 +1442,11 @@
          "Vegetables": 44.0,
          "Cooking oil": 8.8,
          "High-protein Greek yoghurt": 150.0
-        }
+        },
+        "mr": "भाजी उपमा + योगर्ट",
+        "recipes": [
+         "upma"
+        ]
        },
        {
         "dish": "Poha + eggs",
@@ -1182,7 +1461,11 @@
          "Onions": 40,
          "Cooking oil": 8,
          "Eggs": 2
-        }
+        },
+        "mr": "पोहे + अंडी",
+        "recipes": [
+         "poha"
+        ]
        }
       ]
      },
@@ -1203,7 +1486,15 @@
          "Rice": 52.5,
          "Vegetables": 100,
          "Cooking oil": 4
-        }
+        },
+        "mr": "वरण-भात + हंगामी भाजी",
+        "recipes": [
+         "varan",
+         "rice",
+         "sabzi"
+        ],
+        "packable": true,
+        "packNote": "Reheat until steaming hot"
        },
        {
         "dish": "Chicken curry + bhakri",
@@ -1219,7 +1510,14 @@
          "Tomatoes": 40,
          "Cooking oil": 5,
          "Jowar / bajra flour": 60
-        }
+        },
+        "mr": "चिकन रस्सा + भाकरी",
+        "recipes": [
+         "chicken",
+         "bhakri"
+        ],
+        "packable": true,
+        "packNote": "Reheat until steaming hot"
        }
       ]
      },
@@ -1238,7 +1536,9 @@
         "ingredients": {
          "Seasonal fruit": 1,
          "Plain yoghurt / curd": 100
-        }
+        },
+        "mr": "फळ + योगर्ट",
+        "recipes": []
        },
        {
         "dish": "Milk + oats",
@@ -1251,7 +1551,9 @@
         "ingredients": {
          "Milk": 200,
          "Rolled oats": 20
-        }
+        },
+        "mr": "दूध + ओट्स",
+        "recipes": []
        }
       ]
      },
@@ -1269,7 +1571,11 @@
         "diet": "veg",
         "ingredients": {
          "Soy chunks": 39.6
-        }
+        },
+        "mr": "सोया चंक्स",
+        "recipes": [
+         "soy"
+        ]
        },
        {
         "dish": "2 boiled eggs",
@@ -1281,7 +1587,11 @@
         "diet": "egg",
         "ingredients": {
          "Eggs": 2
-        }
+        },
+        "mr": "२ उकडलेली अंडी",
+        "recipes": [
+         "boiled_egg"
+        ]
        }
       ]
      },
@@ -1301,7 +1611,11 @@
          "Rice": 45.0,
          "Moong dal": 30.0,
          "Plain yoghurt / curd": 100
-        }
+        },
+        "mr": "मूग डाळ खिचडी + दही",
+        "recipes": [
+         "khichdi"
+        ]
        },
        {
         "dish": "Zunka + bhakri + salad",
@@ -1317,7 +1631,13 @@
          "Cooking oil": 9.0,
          "Jowar / bajra flour": 60,
          "Salad vegetables": 100
-        }
+        },
+        "mr": "झुणका + भाकरी + कोशिंबीर",
+        "recipes": [
+         "zunka",
+         "bhakri",
+         "salad"
+        ]
        }
       ]
      }
@@ -1859,5 +2179,244 @@
    "aisle": "Fruit & veg"
   }
  },
- "groceryNote": "Quantities come from your chosen meals and portion scaling; prices are December 2026 estimates (AUD per kg, litre or item). Spices, salt and tea are not included."
+ "groceryNote": "Quantities come from your chosen meals and portion scaling; prices are December 2026 estimates (AUD per kg, litre or item). Spices, salt and tea are not included.",
+ "recipes": {
+  "poha": {
+   "title": "Poha",
+   "steps": [
+    "Rinse poha in a sieve until soft (1 minute), drain and add salt, a pinch of sugar and turmeric.",
+    "Heat 1 tsp oil, splutter mustard seeds and curry leaves, add chopped onion, green chilli and peas or potato; cook 4–5 minutes.",
+    "Add poha, mix gently, cover and steam 2 minutes on low heat.",
+    "Finish with lemon juice, coriander and a few roasted peanuts."
+   ]
+  },
+  "upma": {
+   "title": "Upma",
+   "steps": [
+    "Dry-roast rava (semolina) until fragrant, then set aside.",
+    "Heat 1 tsp oil, add mustard seeds, urad dal, curry leaves, onion and mixed vegetables; cook 4 minutes.",
+    "Add about 2½ times as much hot water as rava, with salt; bring to a boil.",
+    "Stir in rava slowly to avoid lumps, cover and cook 2–3 minutes until fluffy."
+   ]
+  },
+  "varan": {
+   "title": "Varan",
+   "steps": [
+    "Wash toor dal and pressure-cook with 2½ cups water, turmeric and a pinch of hing for 3–4 whistles.",
+    "Mash well, add salt, a little jaggery and water to make it pourable.",
+    "Simmer 3 minutes. Optional: top with ½ tsp ghee."
+   ]
+  },
+  "amti": {
+   "title": "Amti",
+   "steps": [
+    "Cook toor dal as for varan and mash.",
+    "Heat 1 tsp oil, add mustard seeds, curry leaves, hing and goda masala; add tamarind and a little jaggery.",
+    "Pour in the dal with water, add salt and simmer 5 minutes."
+   ]
+  },
+  "rice": {
+   "title": "Bhaat (rice)",
+   "steps": [
+    "Rinse rice 2–3 times.",
+    "Cook 1 cup rice with 2 cups water (pressure cooker 2 whistles, or covered pot 15 minutes on low).",
+    "Rest 5 minutes and fluff. Cool quickly if batch cooking."
+   ]
+  },
+  "usal": {
+   "title": "Usal (sprouted matki or moong)",
+   "steps": [
+    "Soak beans overnight, drain and sprout 1–2 days in a cloth or covered box.",
+    "Heat 1 tsp oil, add mustard seeds, hing, curry leaves, onion and ginger-garlic; cook 3 minutes.",
+    "Add sprouts, turmeric, goda or kanda-lasun masala, salt and 1 cup water.",
+    "Cover and cook 10–12 minutes until tender but not mushy; finish with coriander and lemon."
+   ]
+  },
+  "bhakri": {
+   "title": "Bhakri (jowar or bajra)",
+   "steps": [
+    "Mix 60 g flour per bhakri with a pinch of salt and warm water into a soft dough; knead well.",
+    "Pat into a round on a floured board (or between plastic sheets).",
+    "Cook on a hot tava, spreading a little water on top; flip after 1 minute.",
+    "Finish directly on the flame or press on the tava until it puffs."
+   ]
+  },
+  "chapati": {
+   "title": "Chapati",
+   "steps": [
+    "Knead atta with water and a pinch of salt into a soft dough; rest 15 minutes.",
+    "Roll thin rounds, cook on a hot tava 30 seconds per side, then puff on the flame.",
+    "Keep wrapped in a cloth. Brush lightly with ghee if you like."
+   ]
+  },
+  "chicken": {
+   "title": "Chicken rassa (curry)",
+   "steps": [
+    "Marinate chicken thigh pieces with curd, turmeric, chilli and ginger-garlic (15 minutes or overnight).",
+    "Heat 1 tsp oil, fry onion until golden, add tomato and kanda-lasun masala; cook until oil separates.",
+    "Add chicken, sear 5 minutes, then add water and simmer covered 15–20 minutes until cooked through (no pink).",
+    "Finish with coriander. Cool quickly in shallow containers if batch cooking."
+   ]
+  },
+  "chicken_plain": {
+   "title": "Grilled chicken",
+   "steps": [
+    "Season chicken thigh fillets with salt, pepper, chilli, turmeric and lemon.",
+    "Pan-grill or bake at 200 °C for 18–22 minutes until cooked through (75 °C inside).",
+    "Rest 5 minutes and slice."
+   ]
+  },
+  "pithla": {
+   "title": "Pithla",
+   "steps": [
+    "Whisk besan with 3–4 times as much water, salt and turmeric until smooth.",
+    "Heat 1 tsp oil, add mustard seeds, garlic, green chilli and onion; cook 2 minutes.",
+    "Pour in the besan mixture, stirring constantly, and cook on low 5–7 minutes until thick and glossy.",
+    "Finish with coriander."
+   ]
+  },
+  "zunka": {
+   "title": "Zunka",
+   "steps": [
+    "Heat 1½ tsp oil, add mustard seeds, garlic, chilli and lots of chopped onion; cook until soft.",
+    "Sprinkle besan with salt and turmeric, stirring to coat.",
+    "Sprinkle a little water, cover and cook on low 5–7 minutes, stirring, until crumbly and cooked."
+   ]
+  },
+  "thalipeeth": {
+   "title": "Thalipeeth",
+   "steps": [
+    "Mix thalipeeth bhajani flour with chopped onion, coriander, chilli, salt and water into a soft dough.",
+    "Pat a thin round directly on a greased tava or plastic sheet, making 4–5 holes.",
+    "Add a few drops of oil in the holes, cover and cook 3 minutes, flip and cook 2 more."
+   ]
+  },
+  "chole": {
+   "title": "Chole / chana masala",
+   "steps": [
+    "Soak chickpeas overnight and pressure-cook until soft (or use a drained can).",
+    "Fry onion, ginger-garlic and tomato in 1 tsp oil with chole masala until thick.",
+    "Add chickpeas and water, mash a few, simmer 10 minutes. Finish with lemon and coriander."
+   ]
+  },
+  "egg_bhurji": {
+   "title": "Egg bhurji",
+   "steps": [
+    "Heat 1 tsp oil, add onion, green chilli, tomato, turmeric and salt; cook 3 minutes.",
+    "Add beaten eggs (and whites), stir gently on low heat until just set.",
+    "Finish with coriander and pepper."
+   ]
+  },
+  "boiled_egg": {
+   "title": "Boiled eggs",
+   "steps": [
+    "Place eggs in boiling water and cook 10 minutes.",
+    "Cool in cold water, peel. Keep unpeeled in the fridge for up to 7 days."
+   ]
+  },
+  "soy": {
+   "title": "Soy chunks (base)",
+   "steps": [
+    "Boil soy chunks in salted water 5 minutes (about 33 g dry gives 100 g cooked).",
+    "Drain, rinse in cold water and squeeze out the water.",
+    "Use in chaat, salad, stir-fry or keema. Keeps 3 days in the fridge."
+   ]
+  },
+  "soy_chaat": {
+   "title": "Soy chaat or salad",
+   "steps": [
+    "Mix squeezed soy chunks with chopped onion, tomato, cucumber and coriander.",
+    "Season with chaat masala, salt, chilli and lemon."
+   ]
+  },
+  "soy_keema": {
+   "title": "Soy keema",
+   "steps": [
+    "Pulse squeezed soy chunks in a blender or chop finely.",
+    "Fry onion, ginger-garlic, tomato and garam masala in 1 tsp oil until thick.",
+    "Add soy and peas, a splash of water and cook 8 minutes."
+   ]
+  },
+  "stirfry": {
+   "title": "Soy and veg stir-fry",
+   "steps": [
+    "Heat 1 tsp oil, stir-fry garlic, capsicum, carrot, beans and cabbage on high heat 3–4 minutes.",
+    "Add squeezed soy chunks, soy sauce, chilli and pepper; toss 2 minutes."
+   ]
+  },
+  "paneer_bhurji": {
+   "title": "Paneer bhurji",
+   "steps": [
+    "Heat ½ tsp oil, add onion, capsicum, tomato, turmeric, chilli and salt; cook 4 minutes.",
+    "Crumble in paneer, add a splash of milk and cook 2 minutes. Finish with coriander."
+   ]
+  },
+  "oats": {
+   "title": "Overnight oats",
+   "steps": [
+    "Mix oats with Greek yoghurt and a splash of milk in a jar.",
+    "Refrigerate overnight; top with fruit in the morning."
+   ]
+  },
+  "khichdi": {
+   "title": "Dal khichdi",
+   "steps": [
+    "Rinse rice and moong dal together.",
+    "Heat 1 tsp ghee, add cumin, hing and turmeric; add rice and dal with 4 times as much water and salt.",
+    "Pressure-cook 3–4 whistles; loosen with hot water before serving."
+   ]
+  },
+  "egg_curry": {
+   "title": "Egg curry",
+   "steps": [
+    "Boil and peel eggs, make 2 slits in each.",
+    "Fry onion, ginger-garlic and tomato with kanda-lasun masala in 1 tsp oil until thick.",
+    "Add water, simmer 5 minutes, add eggs and cook 3 more minutes."
+   ]
+  },
+  "chilla": {
+   "title": "Besan chilla",
+   "steps": [
+    "Whisk besan with water, salt, turmeric, ajwain, chopped onion, tomato and coriander into a pouring batter.",
+    "Spread thinly on a hot greased tava, cook 2 minutes each side with a few drops of oil."
+   ]
+  },
+  "sabzi": {
+   "title": "Dry sabzi (cabbage, beans or seasonal veg)",
+   "steps": [
+    "Heat 1 tsp oil, add mustard seeds, hing, curry leaves and green chilli.",
+    "Add chopped vegetables, turmeric and salt; cover and cook on low 8–12 minutes, stirring.",
+    "Finish with a little grated coconut or roasted peanut powder and coriander."
+   ]
+  },
+  "salad": {
+   "title": "Koshimbir (salad)",
+   "steps": [
+    "Chop cucumber, tomato and onion.",
+    "Add salt, lemon, coriander and a spoon of crushed roasted peanuts."
+   ]
+  },
+  "tuna": {
+   "title": "Tuna sandwich",
+   "steps": [
+    "Drain tuna and mix with a spoon of yoghurt, pepper, onion and lemon.",
+    "Fill wholemeal bread with tuna, lettuce and tomato."
+   ]
+  },
+  "sweet_potato": {
+   "title": "Roasted sweet potato",
+   "steps": [
+    "Cut sweet potato into wedges, toss with ½ tsp oil, salt and chilli.",
+    "Roast at 200 °C for 25–30 minutes, turning once."
+   ]
+  },
+  "misal": {
+   "title": "Misal (lighter)",
+   "steps": [
+    "Make matki usal (see usal) with a spicier, thinner gravy (kat).",
+    "Serve in a bowl topped with onion, coriander, lemon and only a small spoon of farsan.",
+    "Eat with one pav."
+   ]
+  }
+ }
 }

@@ -9,7 +9,8 @@
   "fat": 8,
   "category": "Indian dishes",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "भाजी पोहे"
  },
  {
   "id": "food-002",
@@ -21,7 +22,8 @@
   "fat": 8,
   "category": "Indian dishes",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "कांदा पोहे"
  },
  {
   "id": "food-003",
@@ -33,7 +35,8 @@
   "fat": 8,
   "category": "Indian dishes",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "उपमा"
  },
  {
   "id": "food-004",
@@ -45,7 +48,8 @@
   "fat": 9,
   "category": "Indian dishes",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "थालीपीठ"
  },
  {
   "id": "food-005",
@@ -57,7 +61,8 @@
   "fat": 13,
   "category": "Indian dishes",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "मिसळ पाव"
  },
  {
   "id": "food-006",
@@ -69,7 +74,8 @@
   "fat": 4,
   "category": "Indian dishes",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "मटकी उसळ"
  },
  {
   "id": "food-007",
@@ -81,7 +87,8 @@
   "fat": 4,
   "category": "Indian dishes",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "मूग उसळ"
  },
  {
   "id": "food-008",
@@ -93,7 +100,8 @@
   "fat": 5,
   "category": "Indian dishes",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "चणा उसळ"
  },
  {
   "id": "food-009",
@@ -105,7 +113,8 @@
   "fat": 9,
   "category": "Indian dishes",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "पिठलं"
  },
  {
   "id": "food-010",
@@ -117,7 +126,8 @@
   "fat": 10,
   "category": "Indian dishes",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "झुणका"
  },
  {
   "id": "food-011",
@@ -129,7 +139,8 @@
   "fat": 3,
   "category": "Indian dishes",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "वरण"
  },
  {
   "id": "food-012",
@@ -141,7 +152,8 @@
   "fat": 5,
   "category": "Indian dishes",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "आमटी"
  },
  {
   "id": "food-013",
@@ -153,7 +165,8 @@
   "fat": 2,
   "category": "Grains & breads",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "ज्वारीची भाकरी"
  },
  {
   "id": "food-014",
@@ -165,7 +178,8 @@
   "fat": 3,
   "category": "Grains & breads",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "बाजरीची भाकरी"
  },
  {
   "id": "food-015",
@@ -177,7 +191,8 @@
   "fat": 1,
   "category": "Grains & breads",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "चपाती"
  },
  {
   "id": "food-016",
@@ -189,7 +204,8 @@
   "fat": 0.5,
   "category": "Grains & breads",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "भात"
  },
  {
   "id": "food-017",
@@ -201,7 +217,8 @@
   "fat": 1.5,
   "category": "Grains & breads",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "ब्राऊन राइस"
  },
  {
   "id": "food-018",
@@ -213,7 +230,8 @@
   "fat": 7,
   "category": "Indian dishes",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "डाळ खिचडी"
  },
  {
   "id": "food-019",
@@ -225,7 +243,8 @@
   "fat": 12,
   "category": "Indian dishes",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "साबुदाणा खिचडी"
  },
  {
   "id": "food-020",
@@ -237,7 +256,8 @@
   "fat": 15,
   "category": "Indian dishes",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "साबुदाणा वडा"
  },
  {
   "id": "food-021",
@@ -249,7 +269,8 @@
   "fat": 16,
   "category": "Protein",
   "source": "estimated",
-  "diet": "egg"
+  "diet": "egg",
+  "mr": "अंडा भुर्जी"
  },
  {
   "id": "food-022",
@@ -261,7 +282,8 @@
   "fat": 5.3,
   "category": "Protein",
   "source": "estimated",
-  "diet": "egg"
+  "diet": "egg",
+  "mr": "उकडलेलं अंडं"
  },
  {
   "id": "food-023",
@@ -273,7 +295,8 @@
   "fat": 21,
   "category": "Protein",
   "source": "estimated",
-  "diet": "non-veg"
+  "diet": "non-veg",
+  "mr": "चिकन रस्सा"
  },
  {
   "id": "food-024",
@@ -285,7 +308,8 @@
   "fat": 5,
   "category": "Protein",
   "source": "estimated",
-  "diet": "non-veg"
+  "diet": "non-veg",
+  "mr": "चिकन ब्रेस्ट"
  },
  {
   "id": "food-025",
@@ -297,7 +321,8 @@
   "fat": 2,
   "category": "Protein",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "सोया चंक्स"
  },
  {
   "id": "food-026",
@@ -309,7 +334,8 @@
   "fat": 20,
   "category": "Dairy",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "पनीर"
  },
  {
   "id": "food-027",
@@ -321,7 +347,8 @@
   "fat": 6,
   "category": "Dairy",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "दही"
  },
  {
   "id": "food-028",
@@ -333,7 +360,8 @@
   "fat": 3.3,
   "category": "Dairy",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "ग्रीक योगर्ट"
  },
  {
   "id": "food-029",
@@ -345,7 +373,8 @@
   "fat": 4,
   "category": "Dairy",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "दूध (कमी स्निग्ध)"
  },
  {
   "id": "food-030",
@@ -357,7 +386,8 @@
   "fat": 14,
   "category": "Snacks & extras",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "भाजलेले शेंगदाणे"
  },
  {
   "id": "food-031",
@@ -369,7 +399,8 @@
   "fat": 0.4,
   "category": "Fruit & veg",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "केळं"
  },
  {
   "id": "food-032",
@@ -381,7 +412,8 @@
   "fat": 0.3,
   "category": "Fruit & veg",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "सफरचंद"
  },
  {
   "id": "food-033",
@@ -393,7 +425,8 @@
   "fat": 0.2,
   "category": "Fruit & veg",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "संत्रं"
  },
  {
   "id": "food-034",
@@ -405,7 +438,8 @@
   "fat": 3.4,
   "category": "Grains & breads",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "ओट्स"
  },
  {
   "id": "food-035",
@@ -417,7 +451,8 @@
   "fat": 1.8,
   "category": "Grains & breads",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "गव्हाचा ब्रेड"
  },
  {
   "id": "food-036",
@@ -429,7 +464,8 @@
   "fat": 1,
   "category": "Protein",
   "source": "estimated",
-  "diet": "non-veg"
+  "diet": "non-veg",
+  "mr": "ट्यूना"
  },
  {
   "id": "food-037",
@@ -441,7 +477,8 @@
   "fat": 4,
   "category": "Protein",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "काबुली चणे"
  },
  {
   "id": "food-038",
@@ -453,7 +490,8 @@
   "fat": 0.2,
   "category": "Fruit & veg",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "भाजलेलं रताळं"
  },
  {
   "id": "food-039",
@@ -465,7 +503,8 @@
   "fat": 0.5,
   "category": "Fruit & veg",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "कोशिंबीर"
  },
  {
   "id": "food-040",
@@ -477,7 +516,8 @@
   "fat": 7.5,
   "category": "Fruit & veg",
   "source": "estimated",
-  "diet": "veg"
+  "diet": "veg",
+  "mr": "ॲव्होकॅडो"
  },
  {
   "id": "food-041",
@@ -489,7 +529,8 @@
   "fat": 8,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "बटाट्याची भाजी"
  },
  {
   "id": "food-042",
@@ -501,7 +542,8 @@
   "fat": 6,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "कोबीची भाजी"
  },
  {
   "id": "food-043",
@@ -513,7 +555,8 @@
   "fat": 9,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "भेंडीची भाजी"
  },
  {
   "id": "food-044",
@@ -525,7 +568,8 @@
   "fat": 7,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "मेथी / पालक भाजी"
  },
  {
   "id": "food-045",
@@ -537,7 +581,8 @@
   "fat": 6,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "फरसबीची भाजी"
  },
  {
   "id": "food-046",
@@ -549,7 +594,8 @@
   "fat": 7,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "डाळ तडका"
  },
  {
   "id": "food-047",
@@ -561,7 +607,8 @@
   "fat": 4,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "मसूर डाळ"
  },
  {
   "id": "food-048",
@@ -573,7 +620,8 @@
   "fat": 6,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "राजमा"
  },
  {
   "id": "food-049",
@@ -585,7 +633,8 @@
   "fat": 8,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "छोले"
  },
  {
   "id": "food-050",
@@ -597,7 +646,8 @@
   "fat": 4,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "सांबार"
  },
  {
   "id": "food-051",
@@ -609,7 +659,8 @@
   "fat": 21,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "पालक पनीर"
  },
  {
   "id": "food-052",
@@ -621,7 +672,8 @@
   "fat": 23,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "पनीर भुर्जी"
  },
  {
   "id": "food-053",
@@ -633,7 +685,8 @@
   "fat": 21,
   "category": "Indian dishes",
   "diet": "egg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "अंडा करी"
  },
  {
   "id": "food-054",
@@ -645,7 +698,8 @@
   "fat": 17,
   "category": "Indian dishes",
   "diet": "non-veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "चिकन बिर्याणी"
  },
  {
   "id": "food-055",
@@ -657,7 +711,8 @@
   "fat": 15,
   "category": "Indian dishes",
   "diet": "non-veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "मालवणी माशाचं कालवण"
  },
  {
   "id": "food-056",
@@ -669,7 +724,8 @@
   "fat": 7,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "सोया खिमा"
  },
  {
   "id": "food-057",
@@ -681,7 +737,8 @@
   "fat": 10,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "बेसन चिला"
  },
  {
   "id": "food-058",
@@ -693,7 +750,8 @@
   "fat": 11,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "वडा पाव"
  },
  {
   "id": "food-059",
@@ -705,7 +763,8 @@
   "fat": 17,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "पाव भाजी"
  },
  {
   "id": "food-060",
@@ -717,7 +776,8 @@
   "fat": 1,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "इडली"
  },
  {
   "id": "food-061",
@@ -729,7 +789,8 @@
   "fat": 4,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "साधा डोसा"
  },
  {
   "id": "food-062",
@@ -741,7 +802,8 @@
   "fat": 11,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "आलू पराठा"
  },
  {
   "id": "food-063",
@@ -753,7 +815,8 @@
   "fat": 7,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "पुरणपोळी"
  },
  {
   "id": "food-064",
@@ -765,7 +828,8 @@
   "fat": 14,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "शिरा"
  },
  {
   "id": "food-065",
@@ -777,7 +841,8 @@
   "fat": 12,
   "category": "Indian dishes",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "कोथिंबीर वडी"
  },
  {
   "id": "food-066",
@@ -789,7 +854,8 @@
   "fat": 8,
   "category": "Dairy",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "श्रीखंड"
  },
  {
   "id": "food-067",
@@ -801,7 +867,8 @@
   "fat": 1.5,
   "category": "Grains & breads",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "पाव"
  },
  {
   "id": "food-068",
@@ -813,7 +880,8 @@
   "fat": 0.4,
   "category": "Grains & breads",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "वीट-बिक्स"
  },
  {
   "id": "food-069",
@@ -825,7 +893,8 @@
   "fat": 1.5,
   "category": "Grains & breads",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "होलव्हीट पास्ता"
  },
  {
   "id": "food-070",
@@ -837,7 +906,8 @@
   "fat": 0,
   "category": "Protein",
   "diet": "egg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "अंड्याचा पांढरा भाग"
  },
  {
   "id": "food-071",
@@ -849,7 +919,8 @@
   "fat": 8.5,
   "category": "Protein",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "टोफू"
  },
  {
   "id": "food-072",
@@ -861,7 +932,8 @@
   "fat": 12.5,
   "category": "Protein",
   "diet": "non-veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "चिकन थाय"
  },
  {
   "id": "food-073",
@@ -873,7 +945,8 @@
   "fat": 12,
   "category": "Protein",
   "diet": "non-veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "बीफ खिमा"
  },
  {
   "id": "food-074",
@@ -885,7 +958,8 @@
   "fat": 16,
   "category": "Protein",
   "diet": "non-veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "सॅल्मन मासा"
  },
  {
   "id": "food-075",
@@ -897,7 +971,8 @@
   "fat": 1,
   "category": "Protein",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "मसूर (डबाबंद)"
  },
  {
   "id": "food-076",
@@ -909,7 +984,8 @@
   "fat": 1.5,
   "category": "Protein",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "व्हे प्रोटीन"
  },
  {
   "id": "food-077",
@@ -921,7 +997,8 @@
   "fat": 2,
   "category": "Snacks & extras",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "भाजके चणे"
  },
  {
   "id": "food-078",
@@ -933,7 +1010,8 @@
   "fat": 8,
   "category": "Snacks & extras",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "पीनट बटर"
  },
  {
   "id": "food-079",
@@ -945,7 +1023,8 @@
   "fat": 5,
   "category": "Snacks & extras",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "तूप"
  },
  {
   "id": "food-080",
@@ -957,7 +1036,8 @@
   "fat": 4.5,
   "category": "Snacks & extras",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "तेल"
  },
  {
   "id": "food-081",
@@ -969,7 +1049,8 @@
   "fat": 10,
   "category": "Snacks & extras",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "बदाम"
  },
  {
   "id": "food-082",
@@ -981,7 +1062,8 @@
   "fat": 0.1,
   "category": "Fruit & veg",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "खजूर"
  },
  {
   "id": "food-083",
@@ -993,7 +1075,8 @@
   "fat": 9,
   "category": "Dairy",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "दूध (फुल क्रीम)"
  },
  {
   "id": "food-084",
@@ -1005,7 +1088,8 @@
   "fat": 5.5,
   "category": "Dairy",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "चीज स्लाइस"
  },
  {
   "id": "food-085",
@@ -1017,7 +1101,8 @@
   "fat": 3,
   "category": "Snacks & extras",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "मसाला चहा"
  },
  {
   "id": "food-086",
@@ -1029,7 +1114,8 @@
   "fat": 0.6,
   "category": "Fruit & veg",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "आंबा"
  },
  {
   "id": "food-087",
@@ -1041,7 +1127,8 @@
   "fat": 0.2,
   "category": "Fruit & veg",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "द्राक्षं"
  },
  {
   "id": "food-088",
@@ -1053,6 +1140,7 @@
   "fat": 0.2,
   "category": "Fruit & veg",
   "diet": "veg",
-  "source": "estimated"
+  "source": "estimated",
+  "mr": "कलिंगड"
  }
 ]
