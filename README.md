@@ -1,7 +1,14 @@
-# FitMitra PWA (v1.6.0)
+# FitMitra PWA (v2.0.0)
 
 ## Files
-- index.html
+- index.html (page layout only)
+- styles.css (all styling and the light/dark themes)
+- core.js (shared helpers: Sydney dates, storage, targets, weekly schedule, workout types, exam mode, navigation)
+- today.js (Today screen, Up next card, streaks)
+- food.js (Diet and Log screens, recipes, groceries, batch-cook prep)
+- train.js (Train screen, programmes, session logger, rest timer, strength progress)
+- progress.js (Progress screen, body, weight, check-in, weekly summary, charts)
+- settings.js (Settings, backup, calendar, tour, button wiring; starts the app, so it loads last)
 - manifest.json
 - service-worker.js
 - plan.json
@@ -31,7 +38,7 @@ You can use GitHub Pages for free HTTPS hosting.
 2. Open the installed Home Screen app once.
 3. Turn on Airplane Mode.
 4. Close and reopen FitMitra.
-5. Check Today, Diet, Food Log and Workout.
+5. Check Today, Diet, Log, Train and Progress.
 6. Reconnect and check for updates.
 
 ## Important
@@ -42,8 +49,17 @@ You can use GitHub Pages for free HTTPS hosting.
 
 ## Releasing an update
 1. Change the files.
-2. Bump `CACHE_NAME` in `service-worker.js` and `APP_VERSION` in `index.html`.
+2. Bump `CACHE_NAME` in `service-worker.js` and `APP_VERSION` in `core.js`. If you add a new file, add it to `FILES` in `service-worker.js` too.
 3. Push. Installed apps pick up the new version the next time they open online (or via Settings → Check for app update).
+
+## Changes in 2.0.0
+- Two workout types at once: in Settings → Weekly schedule, give any day its own workout type (for example gym on weekdays and yoga on Sunday). Each type keeps its own rotation and progression, and Train has a Programme switch at the top.
+- Smarter Today: an Up next card shows the one thing to do now (meal, workout, water break or bedtime) with one-tap Log it, Swap, Skip, Start workout or +250 ml, plus food-logging and workout streaks.
+- Exam week mode (Settings or Today, 3, 7 or 14 days): about half the sets for strength sessions and two thirds of the targets for timed sessions, quick breakfast and dinner options, and missed days don't break streaks. It switches itself off when the days are up.
+- First-run tour of each screen (shown once, including for existing users after this update) and a Help card in Settings with a Replay tour button.
+- Accessibility: bigger tap targets (40–44 px), screen-reader labels on navigation, charts, favourites and delete buttons, Escape closes pop-ups, darker green and amber in the light theme for better contrast, and a Larger text and buttons option in Settings → Appearance.
+- Code split into styles.css and six JavaScript files so future changes are safer. The app looks and works the same. If a file is missing, the app says which one.
+- The service worker now fetches HTML, CSS and JS network-first, so code updates arrive as soon as you are online.
 
 ## Changes in 1.6.0
 - Choose your exercise type in setup (and later in Settings): gym, home bodyweight, yoga, Pilates, aerobics/Zumba/dance, walking and running, cycling or swimming, or none.

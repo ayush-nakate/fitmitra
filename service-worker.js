@@ -1,6 +1,6 @@
 // FitMitra service worker. Bump CACHE_NAME on every release so phones pick up the new files.
-const CACHE_NAME = "fitmitra-v1.6.0";
-const FILES = ["./", "./index.html", "./manifest.json", "./plan.json", "./foods.json", "./quotes.json", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png"];
+const CACHE_NAME = "fitmitra-v2.0.0";
+const FILES = ["./", "./index.html", "./styles.css", "./core.js", "./today.js", "./food.js", "./train.js", "./progress.js", "./settings.js", "./manifest.json", "./plan.json", "./foods.json", "./quotes.json", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png"];
 
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(FILES.map(f => new Request(f, { cache: "reload" })))));
@@ -14,7 +14,7 @@ self.addEventListener("activate", event => {
   );
 });
 
-// Pages and data: network first (so updates appear when online), cache as offline fallback.
+// Pages, code (HTML, CSS, JS) and data: network first (so updates appear when online), cache as offline fallback.
 // Icons and other static files: cache first.
 self.addEventListener("fetch", event => {
   const req = event.request;
@@ -22,7 +22,7 @@ self.addEventListener("fetch", event => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   const isPage = req.mode === "navigate";
-  const isData = url.pathname.endsWith(".json") || url.pathname.endsWith(".html") || url.pathname.endsWith("/");
+  const isData = /\.(json|html|js|css)$/.test(url.pathname) || url.pathname.endsWith("/");
 
   if (isPage || isData) {
     event.respondWith(
