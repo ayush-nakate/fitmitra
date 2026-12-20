@@ -1,4 +1,4 @@
-# FitMitra PWA (v1.4.0)
+# FitMitra PWA (v1.5.0)
 
 ## Files
 - index.html
@@ -44,6 +44,10 @@ You can use GitHub Pages for free HTTPS hosting.
 1. Change the files.
 2. Bump `CACHE_NAME` in `service-worker.js` and `APP_VERSION` in `index.html`.
 3. Push. Installed apps pick up the new version the next time they open online (or via Settings → Check for app update).
+
+## Changes in 1.5.0
+- Gym is now optional: the first setup question asks whether you go to the gym. If not, the Gym tab, gym days, workout snacks, gym water bonus and gym calendar reminders are hidden, and protein is set at 1.6 g/kg instead of 2.0 g/kg.
+- Switch gym features on or off any time in Settings → Profile; workout logs are kept.
 
 ## Changes in 1.4.0
 - Uni-day packed lunch mode: tick "Uni / work day" for a weekday in Settings → Weekly schedule; lunch shows options that pack well, with a reheat/cold note.
