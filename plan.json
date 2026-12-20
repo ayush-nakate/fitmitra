@@ -1,5 +1,5 @@
 {
- "appVersion": "1.1.0",
+ "appVersion": "1.1.1",
  "dataSchemaVersion": 1,
  "timezone": "Australia/Sydney",
  "currency": "AUD",
@@ -84,18 +84,18 @@
         "dish": "Vegetable poha + curd",
         "portion": "Poha 250 g (1 bowl), curd 150 g (¾ cup)",
         "kcal": 380,
-        "protein": 14,
-        "carbs": 57,
-        "fat": 10,
+        "protein": 12,
+        "carbs": 55,
+        "fat": 13,
         "diet": "veg"
        },
        {
         "dish": "2-egg bhurji + chapati",
         "portion": "2 eggs, 1 chapati, tomato/onion",
-        "kcal": 360,
-        "protein": 20,
-        "carbs": 30,
-        "fat": 16,
+        "kcal": 330,
+        "protein": 17,
+        "carbs": 27,
+        "fat": 17,
         "diet": "egg"
        }
       ]
@@ -107,8 +107,8 @@
        {
         "dish": "Varan-bhaat + cabbage sabzi",
         "portion": "Rice 160 g (1 cup), varan 200 g (1 cup), sabzi 100 g",
-        "kcal": 480,
-        "protein": 18,
+        "kcal": 475,
+        "protein": 17,
         "carbs": 82,
         "fat": 7,
         "diet": "veg"
@@ -116,10 +116,10 @@
        {
         "dish": "Matki usal + jowar bhakri",
         "portion": "Usal 200 g (1 cup), bhakri 1 medium",
-        "kcal": 450,
+        "kcal": 430,
         "protein": 20,
-        "carbs": 72,
-        "fat": 7,
+        "carbs": 75,
+        "fat": 6,
         "diet": "veg"
        }
       ]
@@ -131,18 +131,18 @@
        {
         "dish": "Banana + roasted peanuts",
         "portion": "1 banana, peanuts 15 g (1 tbsp)",
-        "kcal": 190,
+        "kcal": 195,
         "protein": 5,
         "carbs": 30,
-        "fat": 7,
+        "fat": 8,
         "diet": "veg"
        },
        {
         "dish": "Toast + curd",
         "portion": "1 slice wholemeal, curd 100 g",
-        "kcal": 170,
-        "protein": 8,
-        "carbs": 26,
+        "kcal": 145,
+        "protein": 7,
+        "carbs": 19,
         "fat": 4,
         "diet": "veg"
        }
@@ -155,17 +155,17 @@
        {
         "dish": "Soy chunk chaat",
         "portion": "Cooked soy chunks 120 g, onion, tomato, lemon",
-        "kcal": 190,
-        "protein": 24,
-        "carbs": 14,
-        "fat": 4,
+        "kcal": 170,
+        "protein": 21,
+        "carbs": 17,
+        "fat": 2,
         "diet": "veg"
        },
        {
         "dish": "Milk + boiled eggs",
         "portion": "250 ml milk, 2 eggs",
-        "kcal": 276,
-        "protein": 21,
+        "kcal": 275,
+        "protein": 22,
         "carbs": 13,
         "fat": 15,
         "diet": "egg"
@@ -179,19 +179,19 @@
        {
         "dish": "Chicken curry + bhakri + veg",
         "portion": "Chicken 120 g cooked, 1 small bhakri, veg 100 g",
-        "kcal": 470,
-        "protein": 38,
-        "carbs": 47,
-        "fat": 13,
+        "kcal": 510,
+        "protein": 37,
+        "carbs": 44,
+        "fat": 20,
         "diet": "non-veg"
        },
        {
         "dish": "Pithla + chapati + salad",
         "portion": "Pithla 200 g, 2 chapati, salad",
-        "kcal": 460,
+        "kcal": 480,
         "protein": 20,
-        "carbs": 65,
-        "fat": 12,
+        "carbs": 75,
+        "fat": 11,
         "diet": "veg"
        }
       ]
@@ -207,20 +207,20 @@
       "options": [
        {
         "dish": "Upma + Greek yoghurt",
-        "portion": "Upma 220 g, yoghurt 150 g",
-        "kcal": 360,
-        "protein": 18,
-        "carbs": 48,
+        "portion": "Upma 220 g, high-protein Greek yoghurt 150 g",
+        "kcal": 355,
+        "protein": 21,
+        "carbs": 46,
         "fat": 10,
         "diet": "veg"
        },
        {
         "dish": "Thalipeeth + curd",
         "portion": "1 medium thalipeeth, curd 150 g",
-        "kcal": 390,
-        "protein": 14,
-        "carbs": 48,
-        "fat": 15,
+        "kcal": 350,
+        "protein": 12,
+        "carbs": 45,
+        "fat": 14,
         "diet": "veg"
        }
       ]
@@ -232,19 +232,19 @@
        {
         "dish": "Chicken rice bowl + salad",
         "portion": "Chicken 120 g, rice 150 g, salad 100 g",
-        "kcal": 470,
-        "protein": 38,
-        "carbs": 55,
-        "fat": 9,
+        "kcal": 455,
+        "protein": 35,
+        "carbs": 46,
+        "fat": 13,
         "diet": "non-veg"
        },
        {
         "dish": "Chole + rice",
         "portion": "Chole 200 g, rice 120 g",
-        "kcal": 460,
-        "protein": 18,
-        "carbs": 75,
-        "fat": 9,
+        "kcal": 425,
+        "protein": 15,
+        "carbs": 72,
+        "fat": 8,
         "diet": "veg"
        }
       ]
@@ -258,16 +258,16 @@
         "portion": "1 banana, milk 200 ml",
         "kcal": 200,
         "protein": 8,
-        "carbs": 38,
-        "fat": 3,
+        "carbs": 37,
+        "fat": 4,
         "diet": "veg"
        },
        {
         "dish": "Apple + peanuts",
         "portion": "1 apple, peanuts 20 g",
-        "kcal": 210,
+        "kcal": 215,
         "protein": 5,
-        "carbs": 29,
+        "carbs": 28,
         "fat": 10,
         "diet": "veg"
        }
@@ -280,8 +280,8 @@
        {
         "dish": "Egg bhurji",
         "portion": "2 eggs + 2 egg whites",
-        "kcal": 240,
-        "protein": 24,
+        "kcal": 225,
+        "protein": 20,
         "carbs": 4,
         "fat": 14,
         "diet": "egg"
@@ -304,19 +304,19 @@
        {
         "dish": "Amti + bhakri + beans sabzi",
         "portion": "Amti 200 g, bhakri 1, beans 100 g",
-        "kcal": 450,
-        "protein": 18,
-        "carbs": 68,
-        "fat": 10,
+        "kcal": 495,
+        "protein": 19,
+        "carbs": 81,
+        "fat": 11,
         "diet": "veg"
        },
        {
         "dish": "Paneer bhurji + chapati",
         "portion": "Paneer 100 g, 2 chapati, veg",
-        "kcal": 480,
-        "protein": 24,
-        "carbs": 48,
-        "fat": 19,
+        "kcal": 530,
+        "protein": 26,
+        "carbs": 52,
+        "fat": 25,
         "diet": "veg"
        }
       ]
@@ -332,20 +332,20 @@
       "options": [
        {
         "dish": "Overnight oats + yoghurt",
-        "portion": "Oats 40 g, yoghurt 170 g, fruit",
-        "kcal": 350,
-        "protein": 20,
-        "carbs": 48,
-        "fat": 8,
+        "portion": "Oats 40 g, high-protein Greek yoghurt 170 g, fruit",
+        "kcal": 310,
+        "protein": 22,
+        "carbs": 39,
+        "fat": 7,
         "diet": "veg"
        },
        {
         "dish": "Kanda poha + boiled egg",
         "portion": "Poha 220 g, 1 egg",
-        "kcal": 360,
-        "protein": 13,
-        "carbs": 52,
-        "fat": 11,
+        "kcal": 335,
+        "protein": 12,
+        "carbs": 43,
+        "fat": 12,
         "diet": "egg"
        }
       ]
@@ -357,18 +357,18 @@
        {
         "dish": "Zunka + bhakri + salad",
         "portion": "Zunka 180 g, bhakri 1, salad",
-        "kcal": 470,
+        "kcal": 480,
         "protein": 20,
-        "carbs": 65,
-        "fat": 13,
+        "carbs": 73,
+        "fat": 12,
         "diet": "veg"
        },
        {
         "dish": "Dal rice + curd",
         "portion": "Dal 200 g, rice 150 g, curd 100 g",
-        "kcal": 460,
-        "protein": 20,
-        "carbs": 75,
+        "kcal": 445,
+        "protein": 19,
+        "carbs": 76,
         "fat": 7,
         "diet": "veg"
        }
@@ -381,18 +381,18 @@
        {
         "dish": "Banana + yoghurt",
         "portion": "1 banana, yoghurt 100 g",
-        "kcal": 170,
+        "kcal": 165,
         "protein": 5,
         "carbs": 32,
-        "fat": 3,
+        "fat": 4,
         "diet": "veg"
        },
        {
         "dish": "Toast + peanut butter",
         "portion": "2 slices, peanut butter 10 g",
-        "kcal": 220,
-        "protein": 9,
-        "carbs": 32,
+        "kcal": 225,
+        "protein": 10,
+        "carbs": 30,
         "fat": 7,
         "diet": "veg"
        }
@@ -405,19 +405,19 @@
        {
         "dish": "Tuna sandwich",
         "portion": "Tuna 95 g, 2 wholemeal slices",
-        "kcal": 285,
-        "protein": 32,
-        "carbs": 30,
+        "kcal": 275,
+        "protein": 30,
+        "carbs": 28,
         "fat": 3,
         "diet": "non-veg"
        },
        {
         "dish": "Soy and veg stir-fry",
         "portion": "Soy 120 g, vegetables 100 g",
-        "kcal": 210,
-        "protein": 25,
-        "carbs": 17,
-        "fat": 4,
+        "kcal": 225,
+        "protein": 23,
+        "carbs": 21,
+        "fat": 6,
         "diet": "veg"
        }
       ]
@@ -429,19 +429,19 @@
        {
         "dish": "Egg curry + rice",
         "portion": "2 eggs, gravy, rice 130 g",
-        "kcal": 430,
-        "protein": 19,
-        "carbs": 48,
-        "fat": 17,
+        "kcal": 415,
+        "protein": 17,
+        "carbs": 43,
+        "fat": 18,
         "diet": "egg"
        },
        {
         "dish": "Moong usal + chapati",
         "portion": "Usal 200 g, 2 chapati",
-        "kcal": 450,
-        "protein": 22,
-        "carbs": 67,
-        "fat": 8,
+        "kcal": 440,
+        "protein": 21,
+        "carbs": 76,
+        "fat": 6,
         "diet": "veg"
        }
       ]
@@ -458,19 +458,19 @@
        {
         "dish": "Besan chilla + curd",
         "portion": "2 small chilla (80 g besan), curd 100 g",
-        "kcal": 360,
-        "protein": 19,
-        "carbs": 42,
-        "fat": 11,
+        "kcal": 430,
+        "protein": 21,
+        "carbs": 53,
+        "fat": 14,
         "diet": "veg"
        },
        {
         "dish": "Upma + 2 egg whites",
         "portion": "Upma 220 g, 2 egg whites",
-        "kcal": 330,
-        "protein": 15,
-        "carbs": 46,
-        "fat": 8,
+        "kcal": 280,
+        "protein": 13,
+        "carbs": 40,
+        "fat": 7,
         "diet": "egg"
        }
       ]
@@ -482,19 +482,19 @@
        {
         "dish": "Matki usal + rice",
         "portion": "Usal 200 g, rice 150 g",
-        "kcal": 440,
-        "protein": 19,
-        "carbs": 72,
-        "fat": 7,
+        "kcal": 415,
+        "protein": 18,
+        "carbs": 74,
+        "fat": 4,
         "diet": "veg"
        },
        {
         "dish": "Chicken curry + chapati",
         "portion": "Chicken 120 g, 2 chapati",
-        "kcal": 480,
-        "protein": 39,
-        "carbs": 45,
-        "fat": 14,
+        "kcal": 505,
+        "protein": 38,
+        "carbs": 49,
+        "fat": 17,
         "diet": "non-veg"
        }
       ]
@@ -506,19 +506,19 @@
        {
         "dish": "Banana + roasted chana",
         "portion": "Banana 1, roasted chana 25 g",
-        "kcal": 210,
+        "kcal": 200,
         "protein": 7,
-        "carbs": 39,
-        "fat": 3,
+        "carbs": 41,
+        "fat": 2,
         "diet": "veg"
        },
        {
         "dish": "Milk + dates",
-        "portion": "Milk 200 ml, 2 dates",
-        "kcal": 190,
-        "protein": 7,
-        "carbs": 31,
-        "fat": 4,
+        "portion": "Milk 200 ml, 2 Medjool dates",
+        "kcal": 230,
+        "protein": 8,
+        "carbs": 46,
+        "fat": 3,
         "diet": "veg"
        }
       ]
@@ -531,18 +531,18 @@
         "dish": "2 boiled eggs + milk",
         "portion": "2 eggs, milk 150 ml",
         "kcal": 230,
-        "protein": 19,
+        "protein": 18,
         "carbs": 8,
-        "fat": 14,
+        "fat": 13,
         "diet": "egg"
        },
        {
         "dish": "Soy chunk salad",
         "portion": "Soy 130 g, salad",
-        "kcal": 200,
-        "protein": 25,
-        "carbs": 15,
-        "fat": 3,
+        "kcal": 190,
+        "protein": 24,
+        "carbs": 20,
+        "fat": 2,
         "diet": "veg"
        }
       ]
@@ -554,18 +554,18 @@
        {
         "dish": "Pithla + bhakri + veg",
         "portion": "Pithla 200 g, bhakri 1, veg 100 g",
-        "kcal": 470,
+        "kcal": 515,
         "protein": 20,
-        "carbs": 68,
-        "fat": 11,
+        "carbs": 76,
+        "fat": 15,
         "diet": "veg"
        },
        {
         "dish": "Dal khichdi + yoghurt",
         "portion": "Khichdi 250 g, yoghurt 100 g",
-        "kcal": 440,
-        "protein": 18,
-        "carbs": 68,
+        "kcal": 335,
+        "protein": 14,
+        "carbs": 50,
         "fat": 9,
         "diet": "veg"
        }
@@ -583,16 +583,16 @@
        {
         "dish": "Poha + boiled eggs",
         "portion": "Poha 200 g, 2 eggs",
-        "kcal": 430,
-        "protein": 19,
-        "carbs": 48,
-        "fat": 16,
+        "kcal": 390,
+        "protein": 18,
+        "carbs": 40,
+        "fat": 17,
         "diet": "egg"
        },
        {
         "dish": "Oats + milk + banana",
         "portion": "Oats 40 g, milk 200 ml, banana",
-        "kcal": 360,
+        "kcal": 350,
         "protein": 14,
         "carbs": 61,
         "fat": 7,
@@ -607,19 +607,19 @@
        {
         "dish": "Chicken rice bowl",
         "portion": "Chicken 120 g, rice 150 g, veg",
-        "kcal": 470,
-        "protein": 38,
-        "carbs": 55,
-        "fat": 9,
+        "kcal": 460,
+        "protein": 35,
+        "carbs": 48,
+        "fat": 13,
         "diet": "non-veg"
        },
        {
         "dish": "Chana masala + bhakri",
         "portion": "Chana 200 g, bhakri 1",
-        "kcal": 470,
-        "protein": 19,
-        "carbs": 72,
-        "fat": 9,
+        "kcal": 480,
+        "protein": 18,
+        "carbs": 81,
+        "fat": 10,
         "diet": "veg"
        }
       ]
@@ -631,18 +631,18 @@
        {
         "dish": "Fruit + peanuts",
         "portion": "1 seasonal fruit, peanuts 20 g",
-        "kcal": 200,
-        "protein": 5,
-        "carbs": 28,
+        "kcal": 190,
+        "protein": 6,
+        "carbs": 20,
         "fat": 10,
         "diet": "veg"
        },
        {
         "dish": "Curd + banana",
         "portion": "Curd 150 g, banana ½",
-        "kcal": 170,
+        "kcal": 145,
         "protein": 6,
-        "carbs": 25,
+        "carbs": 21,
         "fat": 5,
         "diet": "veg"
        }
@@ -664,8 +664,8 @@
        {
         "dish": "Egg bhurji",
         "portion": "2 eggs + 2 whites",
-        "kcal": 240,
-        "protein": 24,
+        "kcal": 225,
+        "protein": 20,
         "carbs": 4,
         "fat": 14,
         "diet": "egg"
@@ -679,19 +679,19 @@
        {
         "dish": "Amti + rice + veg",
         "portion": "Amti 200 g, rice 130 g, veg",
-        "kcal": 440,
-        "protein": 18,
-        "carbs": 70,
-        "fat": 8,
+        "kcal": 455,
+        "protein": 17,
+        "carbs": 74,
+        "fat": 9,
         "diet": "veg"
        },
        {
         "dish": "Chicken + sweet potato",
         "portion": "Chicken 120 g, sweet potato 180 g",
-        "kcal": 430,
-        "protein": 37,
-        "carbs": 40,
-        "fat": 10,
+        "kcal": 400,
+        "protein": 33,
+        "carbs": 37,
+        "fat": 13,
         "diet": "non-veg"
        }
       ]
@@ -708,19 +708,19 @@
        {
         "dish": "Thalipeeth + curd",
         "portion": "1 medium, curd 150 g",
-        "kcal": 390,
-        "protein": 14,
-        "carbs": 48,
-        "fat": 15,
+        "kcal": 350,
+        "protein": 12,
+        "carbs": 45,
+        "fat": 14,
         "diet": "veg"
        },
        {
         "dish": "Egg bhurji toast",
         "portion": "2 eggs, 2 slices wholemeal",
-        "kcal": 395,
-        "protein": 23,
-        "carbs": 32,
-        "fat": 17,
+        "kcal": 360,
+        "protein": 20,
+        "carbs": 31,
+        "fat": 16,
         "diet": "egg"
        }
       ]
@@ -741,10 +741,10 @@
        {
         "dish": "Chicken curry + rice",
         "portion": "Chicken 120 g, rice 150 g",
-        "kcal": 470,
-        "protein": 38,
-        "carbs": 55,
-        "fat": 9,
+        "kcal": 480,
+        "protein": 35,
+        "carbs": 47,
+        "fat": 15,
         "diet": "non-veg"
        }
       ]
@@ -758,17 +758,17 @@
         "portion": "1 banana, milk 200 ml",
         "kcal": 200,
         "protein": 8,
-        "carbs": 38,
-        "fat": 3,
+        "carbs": 37,
+        "fat": 4,
         "diet": "veg"
        },
        {
         "dish": "Roasted chana + orange",
         "portion": "Chana 25 g, 1 orange",
-        "kcal": 160,
-        "protein": 6,
+        "kcal": 155,
+        "protein": 7,
         "carbs": 29,
-        "fat": 2,
+        "fat": 1,
         "diet": "veg"
        }
       ]
@@ -779,8 +779,8 @@
       "options": [
        {
         "dish": "Greek yoghurt",
-        "portion": "170 g tub",
-        "kcal": 120,
+        "portion": "170 g tub, high-protein (strained)",
+        "kcal": 125,
         "protein": 17,
         "carbs": 7,
         "fat": 3,
@@ -789,7 +789,7 @@
        {
         "dish": "Boiled eggs",
         "portion": "2 large",
-        "kcal": 156,
+        "kcal": 155,
         "protein": 13,
         "carbs": 1,
         "fat": 11,
@@ -804,16 +804,16 @@
        {
         "dish": "Soy keema + chapati",
         "portion": "Soy 150 g, 2 chapati",
-        "kcal": 420,
-        "protein": 31,
-        "carbs": 48,
-        "fat": 8,
+        "kcal": 455,
+        "protein": 34,
+        "carbs": 64,
+        "fat": 7,
         "diet": "veg"
        },
        {
         "dish": "Pithla + rice + salad",
         "portion": "Pithla 200 g, rice 120 g, salad",
-        "kcal": 430,
+        "kcal": 415,
         "protein": 17,
         "carbs": 65,
         "fat": 10,
@@ -832,20 +832,20 @@
       "options": [
        {
         "dish": "Vegetable upma + yoghurt",
-        "portion": "Upma 220 g, yoghurt 150 g",
-        "kcal": 360,
-        "protein": 16,
-        "carbs": 48,
+        "portion": "Upma 220 g, high-protein Greek yoghurt 150 g",
+        "kcal": 355,
+        "protein": 21,
+        "carbs": 46,
         "fat": 10,
         "diet": "veg"
        },
        {
         "dish": "Poha + eggs",
         "portion": "Poha 200 g, 2 eggs",
-        "kcal": 430,
-        "protein": 19,
-        "carbs": 48,
-        "fat": 16,
+        "kcal": 390,
+        "protein": 18,
+        "carbs": 40,
+        "fat": 17,
         "diet": "egg"
        }
       ]
@@ -857,19 +857,19 @@
        {
         "dish": "Varan-bhaat + seasonal veg",
         "portion": "Varan 200 g, rice 150 g, veg",
-        "kcal": 450,
-        "protein": 18,
-        "carbs": 76,
-        "fat": 6,
+        "kcal": 460,
+        "protein": 17,
+        "carbs": 79,
+        "fat": 7,
         "diet": "veg"
        },
        {
         "dish": "Chicken curry + bhakri",
         "portion": "Chicken 120 g, bhakri 1",
-        "kcal": 460,
-        "protein": 39,
-        "carbs": 45,
-        "fat": 13,
+        "kcal": 495,
+        "protein": 37,
+        "carbs": 48,
+        "fat": 17,
         "diet": "non-veg"
        }
       ]
@@ -881,18 +881,18 @@
        {
         "dish": "Fruit + yoghurt",
         "portion": "1 fruit, yoghurt 100 g",
-        "kcal": 160,
-        "protein": 5,
-        "carbs": 29,
-        "fat": 3,
+        "kcal": 130,
+        "protein": 4,
+        "carbs": 22,
+        "fat": 4,
         "diet": "veg"
        },
        {
         "dish": "Milk + oats",
         "portion": "Milk 200 ml, oats 20 g",
-        "kcal": 200,
+        "kcal": 170,
         "protein": 10,
-        "carbs": 27,
+        "carbs": 22,
         "fat": 5,
         "diet": "veg"
        }
@@ -905,7 +905,7 @@
        {
         "dish": "Soy chunks",
         "portion": "Cooked soy 120 g",
-        "kcal": 155,
+        "kcal": 150,
         "protein": 21,
         "carbs": 13,
         "fat": 2,
@@ -914,7 +914,7 @@
        {
         "dish": "2 boiled eggs",
         "portion": "2 large",
-        "kcal": 156,
+        "kcal": 155,
         "protein": 13,
         "carbs": 1,
         "fat": 11,
@@ -929,19 +929,19 @@
        {
         "dish": "Moong dal khichdi + curd",
         "portion": "Khichdi 250 g, curd 100 g",
-        "kcal": 430,
-        "protein": 18,
-        "carbs": 68,
+        "kcal": 335,
+        "protein": 14,
+        "carbs": 50,
         "fat": 9,
         "diet": "veg"
        },
        {
         "dish": "Zunka + bhakri + salad",
         "portion": "Zunka 180 g, bhakri 1, salad",
-        "kcal": 460,
+        "kcal": 480,
         "protein": 20,
-        "carbs": 65,
-        "fat": 13,
+        "carbs": 73,
+        "fat": 12,
         "diet": "veg"
        }
       ]
@@ -988,27 +988,27 @@
   "storage": "Cool promptly in shallow containers; refrigerate within 1–2 hours. Keep Mon–Wed portions refrigerated at 5°C or below and freeze Thu–Sat portions. Thaw in the fridge overnight and reheat until steaming hot. Use an insulated lunch bag with an ice pack."
  },
  "shopping": {
-  "note": "Indicative AUD estimates only; check current prices and specials. Actual spend varies by store, season, package size and location.",
+  "note": "Prices checked in December 2026 against Coles, Woolworths and Australian Indian grocers, using home-brand or everyday prices, not specials. They are estimates: check current prices, package sizes and weekly specials.",
   "stores": [
    {
     "store": "ALDI / Coles / Woolworths",
     "items": [
      {
       "item": "Rolled oats 1 kg",
-      "estimateAUD": 2.5
+      "estimateAUD": 3.6
      },
      {
       "item": "Eggs 12 pack",
-      "estimateAUD": 5.5,
+      "estimateAUD": 6.7,
       "diet": "egg"
      },
      {
       "item": "Milk 2 L",
-      "estimateAUD": 3.2
+      "estimateAUD": 3.5
      },
      {
-      "item": "Plain yoghurt 1 kg",
-      "estimateAUD": 4.5
+      "item": "Plain (natural) yoghurt 1 kg",
+      "estimateAUD": 5.0
      },
      {
       "item": "Chicken thigh fillets 1 kg",
@@ -1020,20 +1020,20 @@
       "estimateAUD": 3.5
      },
      {
-      "item": "Seasonal vegetables 2 kg",
-      "estimateAUD": 8
+      "item": "Vegetables 2 kg (onions, potatoes, carrots, cabbage)",
+      "estimateAUD": 7.0
      },
      {
       "item": "Rice 1 kg",
-      "estimateAUD": 2.5
+      "estimateAUD": 1.8
      },
      {
-      "item": "Wholemeal bread",
-      "estimateAUD": 2.5
+      "item": "Wholemeal bread 700 g loaf",
+      "estimateAUD": 2.7
      },
      {
       "item": "Peanuts 500 g",
-      "estimateAUD": 3.5
+      "estimateAUD": 4.0
      }
     ]
    },
@@ -1046,23 +1046,24 @@
      },
      {
       "item": "Soy chunks 500 g",
-      "estimateAUD": 3.5
+      "estimateAUD": 4.0
      },
      {
       "item": "Jowar/bajra flour 1 kg",
-      "estimateAUD": 4
+      "estimateAUD": 4.5
      },
      {
       "item": "Poha 1 kg",
-      "estimateAUD": 3
+      "estimateAUD": 4.0
      },
      {
       "item": "Masalas, onions and seasonal greens",
-      "estimateAUD": 5
+      "estimateAUD": 5.0
      }
     ]
    }
-  ]
+  ],
+  "checked": "2026-12"
  },
  "gym": {
   "defaultSplit": [

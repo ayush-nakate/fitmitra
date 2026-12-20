@@ -1,4 +1,4 @@
-# FitMitra PWA (v1.1.0)
+# FitMitra PWA (v1.1.1)
 
 ## Files
 - index.html
@@ -43,6 +43,10 @@ You can use GitHub Pages for free HTTPS hosting.
 1. Change the files.
 2. Bump `CACHE_NAME` in `service-worker.js` and `APP_VERSION` in `index.html`.
 3. Push. Installed apps pick up the new version the next time they open online (or via Settings → Check for app update).
+
+## Changes in 1.1.1
+- Checked every food and meal-plan figure against standard nutrition tables (USDA FoodData Central, Indian Food Composition Tables and Australian pack labels); 14 foods and 70 meal options corrected so meal totals now match their ingredients.
+- Grocery prices re-checked against December 2026 Coles, Woolworths and Indian grocer listings.
 
 ## Changes in 1.1.0
 - Fixed "Erase local app data" (the database was never deleted because it was still open).
