@@ -1,5 +1,5 @@
 {
- "appVersion": "1.2.0",
+ "appVersion": "1.3.1",
  "dataSchemaVersion": 1,
  "timezone": "Australia/Sydney",
  "currency": "AUD",
@@ -87,7 +87,13 @@
         "protein": 12,
         "carbs": 55,
         "fat": 13,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Poha": 100.0,
+         "Onions": 50.0,
+         "Cooking oil": 10.0,
+         "Plain yoghurt / curd": 150.0
+        }
        },
        {
         "dish": "2-egg bhurji + chapati",
@@ -96,7 +102,14 @@
         "protein": 17,
         "carbs": 27,
         "fat": 17,
-        "diet": "egg"
+        "diet": "egg",
+        "ingredients": {
+         "Eggs": 2,
+         "Cooking oil": 5,
+         "Onions": 40,
+         "Tomatoes": 40,
+         "Wheat atta": 35
+        }
        }
       ]
      },
@@ -111,7 +124,13 @@
         "protein": 17,
         "carbs": 82,
         "fat": 7,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Rice": 56.0,
+         "Toor dal": 50,
+         "Vegetables": 100,
+         "Cooking oil": 4
+        }
        },
        {
         "dish": "Matki usal + jowar bhakri",
@@ -120,7 +139,13 @@
         "protein": 20,
         "carbs": 75,
         "fat": 6,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Matki / moong (whole)": 70,
+         "Onions": 30,
+         "Cooking oil": 6,
+         "Jowar / bajra flour": 60
+        }
        }
       ]
      },
@@ -135,7 +160,11 @@
         "protein": 5,
         "carbs": 30,
         "fat": 8,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Bananas": 1,
+         "Peanuts": 15.0
+        }
        },
        {
         "dish": "Toast + curd",
@@ -144,7 +173,11 @@
         "protein": 7,
         "carbs": 19,
         "fat": 4,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Wholemeal bread (slices)": 1,
+         "Plain yoghurt / curd": 100
+        }
        }
       ]
      },
@@ -159,7 +192,12 @@
         "protein": 21,
         "carbs": 17,
         "fat": 2,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Soy chunks": 39.6,
+         "Onions": 40,
+         "Tomatoes": 40
+        }
        },
        {
         "dish": "Milk + boiled eggs",
@@ -168,7 +206,11 @@
         "protein": 22,
         "carbs": 13,
         "fat": 15,
-        "diet": "egg"
+        "diet": "egg",
+        "ingredients": {
+         "Milk": 250.0,
+         "Eggs": 2
+        }
        }
       ]
      },
@@ -183,7 +225,15 @@
         "protein": 37,
         "carbs": 44,
         "fat": 20,
-        "diet": "non-veg"
+        "diet": "non-veg",
+        "ingredients": {
+         "Chicken thigh fillets": 162.0,
+         "Onions": 40,
+         "Tomatoes": 40,
+         "Cooking oil": 9,
+         "Jowar / bajra flour": 45,
+         "Vegetables": 100
+        }
        },
        {
         "dish": "Pithla + chapati + salad",
@@ -192,7 +242,14 @@
         "protein": 20,
         "carbs": 75,
         "fat": 11,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Besan": 50,
+         "Onions": 30,
+         "Cooking oil": 8,
+         "Wheat atta": 70,
+         "Salad vegetables": 100
+        }
        }
       ]
      }
@@ -212,7 +269,13 @@
         "protein": 21,
         "carbs": 46,
         "fat": 10,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Semolina (rava)": 66.0,
+         "Vegetables": 44.0,
+         "Cooking oil": 8.8,
+         "High-protein Greek yoghurt": 150.0
+        }
        },
        {
         "dish": "Thalipeeth + curd",
@@ -221,7 +284,12 @@
         "protein": 12,
         "carbs": 45,
         "fat": 14,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Thalipeeth bhajani flour": 70,
+         "Cooking oil": 5,
+         "Plain yoghurt / curd": 150.0
+        }
        }
       ]
      },
@@ -236,7 +304,13 @@
         "protein": 35,
         "carbs": 46,
         "fat": 13,
-        "diet": "non-veg"
+        "diet": "non-veg",
+        "ingredients": {
+         "Chicken thigh fillets": 162.0,
+         "Rice": 52.5,
+         "Salad vegetables": 70.0,
+         "Cooking oil": 2.5
+        }
        },
        {
         "dish": "Chole + rice",
@@ -245,7 +319,14 @@
         "protein": 15,
         "carbs": 72,
         "fat": 8,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Chickpeas (dry)": 70,
+         "Onions": 40,
+         "Tomatoes": 40,
+         "Cooking oil": 8,
+         "Rice": 42.0
+        }
        }
       ]
      },
@@ -260,7 +341,11 @@
         "protein": 8,
         "carbs": 37,
         "fat": 4,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Bananas": 1,
+         "Milk": 200
+        }
        },
        {
         "dish": "Apple + peanuts",
@@ -269,7 +354,11 @@
         "protein": 5,
         "carbs": 28,
         "fat": 10,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Seasonal fruit": 1,
+         "Peanuts": 20
+        }
        }
       ]
      },
@@ -284,7 +373,13 @@
         "protein": 20,
         "carbs": 4,
         "fat": 14,
-        "diet": "egg"
+        "diet": "egg",
+        "ingredients": {
+         "Eggs": 4,
+         "Cooking oil": 3.0,
+         "Onions": 20.0,
+         "Tomatoes": 20.0
+        }
        },
        {
         "dish": "Soy chunks",
@@ -293,7 +388,10 @@
         "protein": 26,
         "carbs": 16,
         "fat": 2,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Soy chunks": 49.5
+        }
        }
       ]
      },
@@ -308,7 +406,13 @@
         "protein": 19,
         "carbs": 81,
         "fat": 11,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Toor dal": 50,
+         "Cooking oil": 10,
+         "Jowar / bajra flour": 60,
+         "Vegetables": 100
+        }
        },
        {
         "dish": "Paneer bhurji + chapati",
@@ -317,7 +421,14 @@
         "protein": 26,
         "carbs": 52,
         "fat": 25,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Paneer": 100,
+         "Wheat atta": 70,
+         "Onions": 40,
+         "Tomatoes": 40,
+         "Cooking oil": 2.5
+        }
        }
       ]
      }
@@ -337,7 +448,12 @@
         "protein": 22,
         "carbs": 39,
         "fat": 7,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Rolled oats": 40,
+         "High-protein Greek yoghurt": 170.0,
+         "Seasonal fruit": 0.5
+        }
        },
        {
         "dish": "Kanda poha + boiled egg",
@@ -346,7 +462,13 @@
         "protein": 12,
         "carbs": 43,
         "fat": 12,
-        "diet": "egg"
+        "diet": "egg",
+        "ingredients": {
+         "Poha": 88.0,
+         "Onions": 44.0,
+         "Cooking oil": 8.8,
+         "Eggs": 1
+        }
        }
       ]
      },
@@ -361,7 +483,14 @@
         "protein": 20,
         "carbs": 73,
         "fat": 12,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Besan": 54.0,
+         "Onions": 54.0,
+         "Cooking oil": 9.0,
+         "Jowar / bajra flour": 60,
+         "Salad vegetables": 100
+        }
        },
        {
         "dish": "Dal rice + curd",
@@ -370,7 +499,12 @@
         "protein": 19,
         "carbs": 76,
         "fat": 7,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Toor dal": 50,
+         "Rice": 52.5,
+         "Plain yoghurt / curd": 100
+        }
        }
       ]
      },
@@ -385,7 +519,11 @@
         "protein": 5,
         "carbs": 32,
         "fat": 4,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Bananas": 1,
+         "Plain yoghurt / curd": 100
+        }
        },
        {
         "dish": "Toast + peanut butter",
@@ -394,7 +532,11 @@
         "protein": 10,
         "carbs": 30,
         "fat": 7,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Wholemeal bread (slices)": 2,
+         "Peanut butter": 10
+        }
        }
       ]
      },
@@ -409,7 +551,11 @@
         "protein": 30,
         "carbs": 28,
         "fat": 3,
-        "diet": "non-veg"
+        "diet": "non-veg",
+        "ingredients": {
+         "Tuna 95 g can": 1,
+         "Wholemeal bread (slices)": 2
+        }
        },
        {
         "dish": "Soy and veg stir-fry",
@@ -418,7 +564,12 @@
         "protein": 23,
         "carbs": 21,
         "fat": 6,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Soy chunks": 39.6,
+         "Vegetables": 100,
+         "Cooking oil": 4
+        }
        }
       ]
      },
@@ -433,7 +584,14 @@
         "protein": 17,
         "carbs": 43,
         "fat": 18,
-        "diet": "egg"
+        "diet": "egg",
+        "ingredients": {
+         "Eggs": 2,
+         "Onions": 40,
+         "Tomatoes": 40,
+         "Cooking oil": 7.0,
+         "Rice": 45.5
+        }
        },
        {
         "dish": "Moong usal + chapati",
@@ -442,7 +600,13 @@
         "protein": 21,
         "carbs": 76,
         "fat": 6,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Matki / moong (whole)": 70,
+         "Onions": 30,
+         "Cooking oil": 6,
+         "Wheat atta": 70
+        }
        }
       ]
      }
@@ -462,7 +626,14 @@
         "protein": 21,
         "carbs": 53,
         "fat": 14,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Besan": 80,
+         "Cooking oil": 5,
+         "Onions": 20.0,
+         "Tomatoes": 20.0,
+         "Plain yoghurt / curd": 100
+        }
        },
        {
         "dish": "Upma + 2 egg whites",
@@ -471,7 +642,13 @@
         "protein": 13,
         "carbs": 40,
         "fat": 7,
-        "diet": "egg"
+        "diet": "egg",
+        "ingredients": {
+         "Semolina (rava)": 66.0,
+         "Vegetables": 44.0,
+         "Cooking oil": 8.8,
+         "Eggs": 2
+        }
        }
       ]
      },
@@ -486,7 +663,13 @@
         "protein": 18,
         "carbs": 74,
         "fat": 4,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Matki / moong (whole)": 70,
+         "Onions": 30,
+         "Cooking oil": 6,
+         "Rice": 52.5
+        }
        },
        {
         "dish": "Chicken curry + chapati",
@@ -495,7 +678,14 @@
         "protein": 38,
         "carbs": 49,
         "fat": 17,
-        "diet": "non-veg"
+        "diet": "non-veg",
+        "ingredients": {
+         "Chicken thigh fillets": 162.0,
+         "Onions": 40,
+         "Tomatoes": 40,
+         "Cooking oil": 5,
+         "Wheat atta": 70
+        }
        }
       ]
      },
@@ -510,7 +700,11 @@
         "protein": 7,
         "carbs": 41,
         "fat": 2,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Bananas": 1,
+         "Roasted chana": 25.0
+        }
        },
        {
         "dish": "Milk + dates",
@@ -519,7 +713,11 @@
         "protein": 8,
         "carbs": 46,
         "fat": 3,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Milk": 200,
+         "Medjool dates": 2
+        }
        }
       ]
      },
@@ -534,7 +732,11 @@
         "protein": 18,
         "carbs": 8,
         "fat": 13,
-        "diet": "egg"
+        "diet": "egg",
+        "ingredients": {
+         "Eggs": 2,
+         "Milk": 150.0
+        }
        },
        {
         "dish": "Soy chunk salad",
@@ -543,7 +745,11 @@
         "protein": 24,
         "carbs": 20,
         "fat": 2,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Soy chunks": 42.9,
+         "Salad vegetables": 100
+        }
        }
       ]
      },
@@ -558,7 +764,14 @@
         "protein": 20,
         "carbs": 76,
         "fat": 15,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Besan": 50,
+         "Onions": 30,
+         "Cooking oil": 12,
+         "Jowar / bajra flour": 60,
+         "Vegetables": 100
+        }
        },
        {
         "dish": "Dal khichdi + yoghurt",
@@ -567,7 +780,12 @@
         "protein": 14,
         "carbs": 50,
         "fat": 9,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Rice": 45.0,
+         "Moong dal": 30.0,
+         "Plain yoghurt / curd": 100
+        }
        }
       ]
      }
@@ -587,7 +805,13 @@
         "protein": 18,
         "carbs": 40,
         "fat": 17,
-        "diet": "egg"
+        "diet": "egg",
+        "ingredients": {
+         "Poha": 80,
+         "Onions": 40,
+         "Cooking oil": 8,
+         "Eggs": 2
+        }
        },
        {
         "dish": "Oats + milk + banana",
@@ -596,7 +820,12 @@
         "protein": 14,
         "carbs": 61,
         "fat": 7,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Rolled oats": 40,
+         "Milk": 200,
+         "Bananas": 1
+        }
        }
       ]
      },
@@ -611,7 +840,13 @@
         "protein": 35,
         "carbs": 48,
         "fat": 13,
-        "diet": "non-veg"
+        "diet": "non-veg",
+        "ingredients": {
+         "Chicken thigh fillets": 162.0,
+         "Rice": 52.5,
+         "Vegetables": 70.0,
+         "Cooking oil": 2.8
+        }
        },
        {
         "dish": "Chana masala + bhakri",
@@ -620,7 +855,14 @@
         "protein": 18,
         "carbs": 81,
         "fat": 10,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Chickpeas (dry)": 70,
+         "Onions": 40,
+         "Tomatoes": 40,
+         "Cooking oil": 8,
+         "Jowar / bajra flour": 60
+        }
        }
       ]
      },
@@ -635,7 +877,11 @@
         "protein": 6,
         "carbs": 20,
         "fat": 10,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Seasonal fruit": 1,
+         "Peanuts": 20
+        }
        },
        {
         "dish": "Curd + banana",
@@ -644,7 +890,11 @@
         "protein": 6,
         "carbs": 21,
         "fat": 5,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Plain yoghurt / curd": 150.0,
+         "Bananas": 0.5
+        }
        }
       ]
      },
@@ -659,7 +909,10 @@
         "protein": 26,
         "carbs": 16,
         "fat": 2,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Soy chunks": 49.5
+        }
        },
        {
         "dish": "Egg bhurji",
@@ -668,7 +921,13 @@
         "protein": 20,
         "carbs": 4,
         "fat": 14,
-        "diet": "egg"
+        "diet": "egg",
+        "ingredients": {
+         "Eggs": 4,
+         "Cooking oil": 3.0,
+         "Onions": 20.0,
+         "Tomatoes": 20.0
+        }
        }
       ]
      },
@@ -683,7 +942,13 @@
         "protein": 17,
         "carbs": 74,
         "fat": 9,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Toor dal": 50,
+         "Cooking oil": 10,
+         "Rice": 45.5,
+         "Vegetables": 100
+        }
        },
        {
         "dish": "Chicken + sweet potato",
@@ -692,7 +957,12 @@
         "protein": 33,
         "carbs": 37,
         "fat": 13,
-        "diet": "non-veg"
+        "diet": "non-veg",
+        "ingredients": {
+         "Chicken thigh fillets": 162.0,
+         "Sweet potato": 198.0,
+         "Cooking oil": 2.5
+        }
        }
       ]
      }
@@ -712,7 +982,12 @@
         "protein": 12,
         "carbs": 45,
         "fat": 14,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Thalipeeth bhajani flour": 70,
+         "Cooking oil": 5,
+         "Plain yoghurt / curd": 150.0
+        }
        },
        {
         "dish": "Egg bhurji toast",
@@ -721,7 +996,14 @@
         "protein": 20,
         "carbs": 31,
         "fat": 16,
-        "diet": "egg"
+        "diet": "egg",
+        "ingredients": {
+         "Eggs": 2,
+         "Cooking oil": 3.0,
+         "Onions": 20.0,
+         "Tomatoes": 20.0,
+         "Wholemeal bread (slices)": 2
+        }
        }
       ]
      },
@@ -736,7 +1018,14 @@
         "protein": 19,
         "carbs": 62,
         "fat": 11,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Matki / moong (whole)": 50,
+         "Pav": 1,
+         "Farsan": 20,
+         "Onions": 30,
+         "Cooking oil": 8
+        }
        },
        {
         "dish": "Chicken curry + rice",
@@ -745,7 +1034,14 @@
         "protein": 35,
         "carbs": 47,
         "fat": 15,
-        "diet": "non-veg"
+        "diet": "non-veg",
+        "ingredients": {
+         "Chicken thigh fillets": 162.0,
+         "Onions": 40,
+         "Tomatoes": 40,
+         "Cooking oil": 5,
+         "Rice": 52.5
+        }
        }
       ]
      },
@@ -760,7 +1056,11 @@
         "protein": 8,
         "carbs": 37,
         "fat": 4,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Bananas": 1,
+         "Milk": 200
+        }
        },
        {
         "dish": "Roasted chana + orange",
@@ -769,7 +1069,11 @@
         "protein": 7,
         "carbs": 29,
         "fat": 1,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Roasted chana": 25.0,
+         "Seasonal fruit": 1
+        }
        }
       ]
      },
@@ -784,7 +1088,10 @@
         "protein": 17,
         "carbs": 7,
         "fat": 3,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "High-protein Greek yoghurt": 170.0
+        }
        },
        {
         "dish": "Boiled eggs",
@@ -793,7 +1100,10 @@
         "protein": 13,
         "carbs": 1,
         "fat": 11,
-        "diet": "egg"
+        "diet": "egg",
+        "ingredients": {
+         "Eggs": 2
+        }
        }
       ]
      },
@@ -808,7 +1118,14 @@
         "protein": 34,
         "carbs": 64,
         "fat": 7,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Soy chunks": 49.5,
+         "Cooking oil": 3.0,
+         "Onions": 40,
+         "Tomatoes": 40,
+         "Wheat atta": 70
+        }
        },
        {
         "dish": "Pithla + rice + salad",
@@ -817,7 +1134,14 @@
         "protein": 17,
         "carbs": 65,
         "fat": 10,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Besan": 50,
+         "Onions": 30,
+         "Cooking oil": 8,
+         "Rice": 42.0,
+         "Salad vegetables": 100
+        }
        }
       ]
      }
@@ -837,7 +1161,13 @@
         "protein": 21,
         "carbs": 46,
         "fat": 10,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Semolina (rava)": 66.0,
+         "Vegetables": 44.0,
+         "Cooking oil": 8.8,
+         "High-protein Greek yoghurt": 150.0
+        }
        },
        {
         "dish": "Poha + eggs",
@@ -846,7 +1176,13 @@
         "protein": 18,
         "carbs": 40,
         "fat": 17,
-        "diet": "egg"
+        "diet": "egg",
+        "ingredients": {
+         "Poha": 80,
+         "Onions": 40,
+         "Cooking oil": 8,
+         "Eggs": 2
+        }
        }
       ]
      },
@@ -861,7 +1197,13 @@
         "protein": 17,
         "carbs": 79,
         "fat": 7,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Toor dal": 50,
+         "Rice": 52.5,
+         "Vegetables": 100,
+         "Cooking oil": 4
+        }
        },
        {
         "dish": "Chicken curry + bhakri",
@@ -870,7 +1212,14 @@
         "protein": 37,
         "carbs": 48,
         "fat": 17,
-        "diet": "non-veg"
+        "diet": "non-veg",
+        "ingredients": {
+         "Chicken thigh fillets": 162.0,
+         "Onions": 40,
+         "Tomatoes": 40,
+         "Cooking oil": 5,
+         "Jowar / bajra flour": 60
+        }
        }
       ]
      },
@@ -885,7 +1234,11 @@
         "protein": 4,
         "carbs": 22,
         "fat": 4,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Seasonal fruit": 1,
+         "Plain yoghurt / curd": 100
+        }
        },
        {
         "dish": "Milk + oats",
@@ -894,7 +1247,11 @@
         "protein": 10,
         "carbs": 22,
         "fat": 5,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Milk": 200,
+         "Rolled oats": 20
+        }
        }
       ]
      },
@@ -909,7 +1266,10 @@
         "protein": 21,
         "carbs": 13,
         "fat": 2,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Soy chunks": 39.6
+        }
        },
        {
         "dish": "2 boiled eggs",
@@ -918,7 +1278,10 @@
         "protein": 13,
         "carbs": 1,
         "fat": 11,
-        "diet": "egg"
+        "diet": "egg",
+        "ingredients": {
+         "Eggs": 2
+        }
        }
       ]
      },
@@ -933,7 +1296,12 @@
         "protein": 14,
         "carbs": 50,
         "fat": 9,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Rice": 45.0,
+         "Moong dal": 30.0,
+         "Plain yoghurt / curd": 100
+        }
        },
        {
         "dish": "Zunka + bhakri + salad",
@@ -942,7 +1310,14 @@
         "protein": 20,
         "carbs": 73,
         "fat": 12,
-        "diet": "veg"
+        "diet": "veg",
+        "ingredients": {
+         "Besan": 54.0,
+         "Onions": 54.0,
+         "Cooking oil": 9.0,
+         "Jowar / bajra flour": 60,
+         "Salad vegetables": 100
+        }
        }
       ]
      }
@@ -1306,5 +1681,183 @@
     "note": "Five days: follow the four-day split and use Saturday for a lighter full-body or weak-point session (about half the usual sets)."
    }
   }
- }
+ },
+ "groceryCatalogue": {
+  "Poha": {
+   "unit": "g",
+   "price": 4.0,
+   "aisle": "Indian grocer"
+  },
+  "Semolina (rava)": {
+   "unit": "g",
+   "price": 3.0,
+   "aisle": "Indian grocer"
+  },
+  "Toor dal": {
+   "unit": "g",
+   "price": 4.5,
+   "aisle": "Indian grocer"
+  },
+  "Moong dal": {
+   "unit": "g",
+   "price": 5.0,
+   "aisle": "Indian grocer"
+  },
+  "Matki / moong (whole)": {
+   "unit": "g",
+   "price": 5.0,
+   "aisle": "Indian grocer"
+  },
+  "Jowar / bajra flour": {
+   "unit": "g",
+   "price": 4.4,
+   "aisle": "Indian grocer"
+  },
+  "Besan": {
+   "unit": "g",
+   "price": 4.0,
+   "aisle": "Indian grocer"
+  },
+  "Soy chunks": {
+   "unit": "g",
+   "price": 8.0,
+   "aisle": "Indian grocer"
+  },
+  "Chickpeas (dry)": {
+   "unit": "g",
+   "price": 4.0,
+   "aisle": "Indian grocer"
+  },
+  "Roasted chana": {
+   "unit": "g",
+   "price": 8.0,
+   "aisle": "Indian grocer"
+  },
+  "Thalipeeth bhajani flour": {
+   "unit": "g",
+   "price": 10.0,
+   "aisle": "Indian grocer"
+  },
+  "Farsan": {
+   "unit": "g",
+   "price": 12.0,
+   "aisle": "Indian grocer"
+  },
+  "Paneer": {
+   "unit": "g",
+   "price": 20.0,
+   "aisle": "Indian grocer"
+  },
+  "Pav": {
+   "unit": "each",
+   "price": 0.5,
+   "aisle": "Indian grocer"
+  },
+  "Rice": {
+   "unit": "g",
+   "price": 1.8,
+   "aisle": "Supermarket"
+  },
+  "Wheat atta": {
+   "unit": "g",
+   "price": 2.5,
+   "aisle": "Indian grocer"
+  },
+  "Rolled oats": {
+   "unit": "g",
+   "price": 3.6,
+   "aisle": "Supermarket"
+  },
+  "Wholemeal bread (slices)": {
+   "unit": "each",
+   "price": 0.14,
+   "aisle": "Supermarket"
+  },
+  "Plain yoghurt / curd": {
+   "unit": "g",
+   "price": 5.0,
+   "aisle": "Supermarket"
+  },
+  "High-protein Greek yoghurt": {
+   "unit": "g",
+   "price": 9.7,
+   "aisle": "Supermarket"
+  },
+  "Milk": {
+   "unit": "ml",
+   "price": 1.75,
+   "aisle": "Supermarket"
+  },
+  "Eggs": {
+   "unit": "each",
+   "price": 0.56,
+   "aisle": "Supermarket"
+  },
+  "Chicken thigh fillets": {
+   "unit": "g",
+   "price": 13.0,
+   "aisle": "Supermarket"
+  },
+  "Tuna 95 g can": {
+   "unit": "each",
+   "price": 1.5,
+   "aisle": "Supermarket"
+  },
+  "Peanuts": {
+   "unit": "g",
+   "price": 8.0,
+   "aisle": "Supermarket"
+  },
+  "Peanut butter": {
+   "unit": "g",
+   "price": 10.0,
+   "aisle": "Supermarket"
+  },
+  "Cooking oil": {
+   "unit": "ml",
+   "price": 4.0,
+   "aisle": "Supermarket"
+  },
+  "Medjool dates": {
+   "unit": "each",
+   "price": 0.6,
+   "aisle": "Supermarket"
+  },
+  "Onions": {
+   "unit": "g",
+   "price": 4.0,
+   "aisle": "Fruit & veg"
+  },
+  "Tomatoes": {
+   "unit": "g",
+   "price": 7.0,
+   "aisle": "Fruit & veg"
+  },
+  "Vegetables": {
+   "unit": "g",
+   "price": 3.5,
+   "aisle": "Fruit & veg"
+  },
+  "Salad vegetables": {
+   "unit": "g",
+   "price": 4.0,
+   "aisle": "Fruit & veg"
+  },
+  "Sweet potato": {
+   "unit": "g",
+   "price": 4.0,
+   "aisle": "Fruit & veg"
+  },
+  "Bananas": {
+   "unit": "each",
+   "price": 0.42,
+   "aisle": "Fruit & veg"
+  },
+  "Seasonal fruit": {
+   "unit": "each",
+   "price": 0.8,
+   "aisle": "Fruit & veg"
+  }
+ },
+ "groceryNote": "Quantities come from your chosen meals and portion scaling; prices are December 2026 estimates (AUD per kg, litre or item). Spices, salt and tea are not included."
 }

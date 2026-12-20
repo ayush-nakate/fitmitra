@@ -1,4 +1,4 @@
-# FitMitra PWA (v1.2.0)
+# FitMitra PWA (v1.3.1)
 
 ## Files
 - index.html
@@ -36,7 +36,7 @@ You can use GitHub Pages for free HTTPS hosting.
 
 ## Important
 - Nutrition and grocery prices are estimates, not medical advice.
-- Export a JSON backup weekly. iOS may occasionally clear website storage.
+- Save a backup to Files every 3 days (the app reminds you). iOS may occasionally clear website storage.
 - PWA install and .ics import behaviour can vary by iOS version.
 - The app does not use push notifications, background sync, Bluetooth, a backend, accounts or external CDNs.
 
@@ -44,6 +44,21 @@ You can use GitHub Pages for free HTTPS hosting.
 1. Change the files.
 2. Bump `CACHE_NAME` in `service-worker.js` and `APP_VERSION` in `index.html`.
 3. Push. Installed apps pick up the new version the next time they open online (or via Settings → Check for app update).
+
+## Changes in 1.3.1
+- One-tap "Save to Files": opens the iOS share sheet with FitMitra-backup.json so you can save it into a FitMitra folder in On My iPhone (choose Replace to overwrite the previous copy). Falls back to a normal download on computers.
+- "Restore from Files" shows the file's save date before restoring.
+- Backup reminder now appears every 3 days.
+
+## Changes in 1.3.0
+- Weekly schedule (Settings): different wake, breakfast, lunch, gym, dinner and sleep times and gym days for each day of the week. Today, meal plan, workout sessions and the calendar file all follow it.
+- Grocery list built from your chosen meals and portion scaling, grouped by aisle, with costs and tick-off (resets each week).
+- Sunday batch-cook checklist with quantities to cook for Monday–Saturday.
+- Rest timer after each saved set (beeps; +15 s and Skip).
+- Strength progress: estimated 1-rep-max chart per exercise, personal-best alerts and a PB table.
+- Body measurements (waist, chest, arm, hips, thigh) and progress photos with first-vs-latest comparison. Photos stay on the phone; the backup can include or leave them out.
+- Backup reminder on Today after 7 days (or 3 days with no backup).
+- Database upgraded to version 3 (adds body measurements). Existing data is kept.
 
 ## Changes in 1.2.0
 - Meal plan portions scale to your calorie target (toggle on the Diet screen), with a protein top-up suggestion.
